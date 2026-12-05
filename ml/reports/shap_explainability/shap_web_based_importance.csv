@@ -1,0 +1,39 @@
+category,feature,mean_abs_shap,mean_shap,rank
+Web-based,ack_flag_number,0.45225728,-0.26139814,1
+Web-based,IAT,0.41444433,-0.15956607,2
+Web-based,Tot sum,0.19977923,-0.14244032,3
+Web-based,HTTPS,0.1032099,0.020658731,4
+Web-based,psh_flag_number,0.10132177,-0.023906056,5
+Web-based,Rate,0.09955774,-0.03077038,6
+Web-based,Max,0.098302685,0.056323364,7
+Web-based,AVG,0.09599736,-0.04086451,8
+Web-based,Header_Length,0.06689619,-0.010819332,9
+Web-based,Time_To_Live,0.06001257,0.02600797,10
+Web-based,ack_count,0.056138437,0.015234087,11
+Web-based,Min,0.043822903,0.043111097,12
+Web-based,HTTP,0.029517515,-0.0054183775,13
+Web-based,Tot size,0.019745458,-0.0069264644,14
+Web-based,Std,0.019587014,0.0052882796,15
+Web-based,rst_flag_number,0.018770173,0.009614251,16
+Web-based,SSH,0.0169912,0.010087229,17
+Web-based,DNS,0.016031642,0.00902938,18
+Web-based,fin_flag_number,0.0120407455,-0.004952807,19
+Web-based,syn_flag_number,0.010896102,0.004080134,20
+Web-based,syn_count,0.008533803,0.004589999,21
+Web-based,ICMP,0.00786337,0.00028136154,22
+Web-based,TCP,0.0062681697,-0.0028349226,23
+Web-based,Variance,0.0062670372,-0.00195126,24
+Web-based,UDP,0.004848084,-0.00059533294,25
+Web-based,rst_count,0.0028134903,0.0013204813,26
+Web-based,ARP,0.0019031701,0.0012141116,27
+Web-based,fin_count,0.001219439,0.00019584039,28
+Web-based,DHCP,0.00055412017,0.00015091492,29
+Web-based,Protocol Type,0.00052030705,5.370097e-05,30
+Web-based,IPv,0.00013112344,-1.0509263e-05,31
+Web-based,LLC,2.357545e-05,1.8841309e-05,32
+Web-based,IRC,0.0,0.0,33
+Web-based,cwr_flag_number,0.0,0.0,34
+Web-based,ece_flag_number,0.0,0.0,35
+Web-based,SMTP,0.0,0.0,36
+Web-based,Telnet,0.0,0.0,37
+Web-based,IGMP,0.0,0.0,38

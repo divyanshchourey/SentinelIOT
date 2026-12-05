@@ -1,0 +1,7 @@
+sample_index,actual_category,predicted_category,confidence,correct,explained_output_class,csv_file,waterfall_file
+428,DDoS,DDoS,0.9762875437736511,True,DDoS,ddos_correct_428.csv,ddos_correct_428_waterfall.png
+455,DDoS,DoS,0.4876709282398224,False,DoS,ddos_misclassified_455.csv,ddos_misclassified_455_waterfall.png
+856,DoS,DoS,0.7378115057945251,True,DoS,dos_correct_856.csv,dos_correct_856_waterfall.png
+888,DoS,DDoS,0.7319082021713257,False,DDoS,dos_misclassified_888.csv,dos_misclassified_888_waterfall.png
+2552,Web-based,Web-based,0.5806858539581299,True,Web-based,web_based_correct_2552.csv,web_based_correct_2552_waterfall.png
+2549,Web-based,Benign,0.40828371047973633,False,Benign,web_based_misclassified_2549.csv,web_based_misclassified_2549_waterfall.png

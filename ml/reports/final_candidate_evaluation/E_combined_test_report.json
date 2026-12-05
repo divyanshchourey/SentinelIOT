@@ -1,0 +1,293 @@
+{
+    "candidate": "E_combined",
+    "evaluation_partition": "untouched_test",
+    "features": [
+        "Header_Length",
+        "Protocol Type",
+        "Time_To_Live",
+        "Rate",
+        "fin_flag_number",
+        "syn_flag_number",
+        "rst_flag_number",
+        "psh_flag_number",
+        "ack_flag_number",
+        "ece_flag_number",
+        "cwr_flag_number",
+        "HTTP",
+        "HTTPS",
+        "DNS",
+        "SSH",
+        "IRC",
+        "TCP",
+        "UDP",
+        "DHCP",
+        "ARP",
+        "ICMP",
+        "IGMP",
+        "Min"
+    ],
+    "feature_count": 23,
+    "test_samples": 6757759,
+    "test_sources": 47,
+    "metrics": {
+        "accuracy": 0.7915283750130776,
+        "macro_f1_supported": 0.667344868706344,
+        "macro_precision_supported": 0.6523829126676979,
+        "macro_recall_supported": 0.7207665020544551,
+        "weighted_f1": 0.80930649602319,
+        "ddos_to_dos_error_rate": 0.23200911188760298,
+        "web_based_recall": 0.1920447482908639,
+        "reconnaissance_recall": 0.6951010536805902,
+        "benign_false_positive_rate": 0.12287891235361394,
+        "per_class": {
+            "Benign": {
+                "precision": 0.8118672523356683,
+                "recall": 0.8771210876463861,
+                "f1": 0.8432336334550545,
+                "support": 310395
+            },
+            "DDoS": {
+                "precision": 0.9890687912132701,
+                "recall": 0.7561167941845772,
+                "f1": 0.8570452677326075,
+                "support": 4685747
+            },
+            "DoS": {
+                "precision": 0.4717753562188073,
+                "recall": 0.8787110668570991,
+                "f1": 0.6139332013952655,
+                "support": 1109755
+            },
+            "Mirai": {
+                "precision": 0.7181358997666595,
+                "recall": 0.9888945667771274,
+                "f1": 0.8320421965575235,
+                "support": 387468
+            },
+            "Reconnaissance": {
+                "precision": 0.5819004985247737,
+                "recall": 0.6951010536805902,
+                "f1": 0.6334834111412004,
+                "support": 82283
+            },
+            "Spoofing": {
+                "precision": 0.888741101253004,
+                "recall": 0.6573761969445423,
+                "f1": 0.755747634272127,
+                "support": 178893
+            },
+            "Web-based": {
+                "precision": 0.10519148936170213,
+                "recall": 0.1920447482908639,
+                "f1": 0.13592873639063016,
+                "support": 3218
+            },
+            "BruteForce": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0,
+                "support": 0
+            }
+        },
+        "confusion_matrix": [
+            [
+                272254,
+                4,
+                19,
+                26,
+                24862,
+                9646,
+                1673,
+                1911
+            ],
+            [
+                1753,
+                3542972,
+                1087136,
+                52895,
+                501,
+                381,
+                103,
+                6
+            ],
+            [
+                429,
+                38671,
+                975154,
+                95030,
+                57,
+                408,
+                6,
+                0
+            ],
+            [
+                124,
+                443,
+                3127,
+                383165,
+                41,
+                557,
+                11,
+                0
+            ],
+            [
+                18794,
+                5,
+                919,
+                6,
+                57195,
+                3303,
+                1133,
+                928
+            ],
+            [
+                41242,
+                33,
+                633,
+                2433,
+                14236,
+                117600,
+                2331,
+                385
+            ],
+            [
+                747,
+                1,
+                0,
+                0,
+                1398,
+                427,
+                618,
+                27
+            ],
+            [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        ]
+    },
+    "inference": {
+        "device": "cpu",
+        "total_inference_seconds": 6.368426399996679,
+        "mean_batch_latency_ms": 21.809679452043422,
+        "p95_batch_latency_ms": 26.86812500032829,
+        "throughput_rows_per_second": 1061134.8197418947,
+        "batch_size": 25000
+    },
+    "attack_subtypes": {
+        "Benign_Final": {
+            "actual_category": "Benign",
+            "samples": 310395,
+            "correct": 272254,
+            "accuracy": 0.8771210876463861
+        },
+        "DDoS-ACK_Fragmentation": {
+            "actual_category": "DDoS",
+            "samples": 25089,
+            "correct": 24487,
+            "accuracy": 0.9760054207022998
+        },
+        "DDoS-HTTP_Flood": {
+            "actual_category": "DDoS",
+            "samples": 28790,
+            "correct": 62,
+            "accuracy": 0.0021535255296978115
+        },
+        "DDoS-ICMP_Flood": {
+            "actual_category": "DDoS",
+            "samples": 1323632,
+            "correct": 1321554,
+            "accuracy": 0.9984300772420129
+        },
+        "DDoS-ICMP_Fragmentation": {
+            "actual_category": "DDoS",
+            "samples": 113959,
+            "correct": 111541,
+            "accuracy": 0.9787818425925113
+        },
+        "DDoS-PSHACK_FLOOD": {
+            "actual_category": "DDoS",
+            "samples": 615813,
+            "correct": 601528,
+            "accuracy": 0.9768030229956172
+        },
+        "DDoS-RSTFINFLOOD": {
+            "actual_category": "DDoS",
+            "samples": 803071,
+            "correct": 802822,
+            "accuracy": 0.9996899402418964
+        },
+        "DDoS-SynonymousIP_Flood": {
+            "actual_category": "DDoS",
+            "samples": 268316,
+            "correct": 114729,
+            "accuracy": 0.427589111346323
+        },
+        "DDoS-TCP_Flood": {
+            "actual_category": "DDoS",
+            "samples": 92790,
+            "correct": 24597,
+            "accuracy": 0.265082444228904
+        },
+        "DDoS-UDP_Flood": {
+            "actual_category": "DDoS",
+            "samples": 1414287,
+            "correct": 541652,
+            "accuracy": 0.3829859144572495
+        },
+        "DoS-TCP_Flood": {
+            "actual_category": "DoS",
+            "samples": 265323,
+            "correct": 251596,
+            "accuracy": 0.9482630604960746
+        },
+        "DoS-UDP_Flood": {
+            "actual_category": "DoS",
+            "samples": 844432,
+            "correct": 723558,
+            "accuracy": 0.8568576273755614
+        },
+        "Mirai-greeth_flood": {
+            "actual_category": "Mirai",
+            "samples": 137403,
+            "correct": 137023,
+            "accuracy": 0.9972344126401899
+        },
+        "Mirai-greip_flood": {
+            "actual_category": "Mirai",
+            "samples": 140912,
+            "correct": 140766,
+            "accuracy": 0.9989638923583513
+        },
+        "Mirai-udpplain": {
+            "actual_category": "Mirai",
+            "samples": 109153,
+            "correct": 105376,
+            "accuracy": 0.9653971947633139
+        },
+        "Recon-PortScan": {
+            "actual_category": "Reconnaissance",
+            "samples": 82283,
+            "correct": 57195,
+            "accuracy": 0.6951010536805902
+        },
+        "DNS_Spoofing": {
+            "actual_category": "Spoofing",
+            "samples": 178893,
+            "correct": 117600,
+            "accuracy": 0.6573761969445423
+        },
+        "Backdoor_Malware": {
+            "actual_category": "Web-based",
+            "samples": 3218,
+            "correct": 618,
+            "accuracy": 0.1920447482908639
+        }
+    }
+}

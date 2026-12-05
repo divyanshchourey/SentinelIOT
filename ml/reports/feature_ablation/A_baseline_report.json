@@ -1,0 +1,147 @@
+{
+    "experiment": "A_baseline",
+    "feature_count": 38,
+    "removed_features": [],
+    "device": "cuda",
+    "training_samples": 1210438,
+    "validation_samples": 77671,
+    "training_seconds": 9.896274300000186,
+    "validation_inference_seconds": 0.05418950000057521,
+    "accuracy": 0.7984447219683022,
+    "macro_f1_supported_classes": 0.6404176208948311,
+    "ddos_to_dos_error_rate": 0.20055,
+    "web_based_recall": 0.33019042336846,
+    "class_metrics": {
+        "Benign": {
+            "precision": 0.4724112658360381,
+            "recall": 0.9024,
+            "f1": 0.6201635626417429,
+            "support": 5000
+        },
+        "DDoS": {
+            "precision": 0.8677032187670486,
+            "recall": 0.79525,
+            "f1": 0.8298982520219149,
+            "support": 20000
+        },
+        "DoS": {
+            "precision": 0.8108431516936672,
+            "recall": 0.8809,
+            "f1": 0.8444210122699386,
+            "support": 20000
+        },
+        "Mirai": {
+            "precision": 0.9956353785180354,
+            "recall": 0.9923,
+            "f1": 0.9939648911927479,
+            "support": 20000
+        },
+        "Reconnaissance": {
+            "precision": 0.3241565452091768,
+            "recall": 0.530946065428824,
+            "f1": 0.4025473437238143,
+            "support": 2262
+        },
+        "Spoofing": {
+            "precision": 0.6903187011425135,
+            "recall": 0.2296,
+            "f1": 0.34458952423833106,
+            "support": 5000
+        },
+        "Web-based": {
+            "precision": 0.6933229813664596,
+            "recall": 0.33019042336846,
+            "f1": 0.44733876017532875,
+            "support": 5409
+        },
+        "BruteForce": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+        }
+    },
+    "confusion_matrix": [
+        [
+            4512,
+            0,
+            0,
+            0,
+            395,
+            33,
+            28,
+            32
+        ],
+        [
+            0,
+            15905,
+            4011,
+            82,
+            0,
+            1,
+            1,
+            0
+        ],
+        [
+            0,
+            2374,
+            17618,
+            5,
+            1,
+            2,
+            0,
+            0
+        ],
+        [
+            0,
+            51,
+            99,
+            19846,
+            1,
+            3,
+            0,
+            0
+        ],
+        [
+            789,
+            0,
+            0,
+            0,
+            1201,
+            149,
+            25,
+            98
+        ],
+        [
+            2974,
+            0,
+            0,
+            0,
+            138,
+            1148,
+            736,
+            4
+        ],
+        [
+            1276,
+            0,
+            0,
+            0,
+            1969,
+            327,
+            1786,
+            51
+        ],
+        [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ]
+    ],
+    "best_iteration": 49
+}

@@ -1,0 +1,55 @@
+# Secrets & local environment
+.env
+**/.env
+!.env.example
+!**/.env.example
+
+# Python virtual environments & caches
+venv/
+.venv/
+**/venv/
+**/.venv/
+security_audit_venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+**/.pytest_cache/
+
+# Node / Vite frontend build & dependencies
+node_modules/
+**/node_modules/
+SentinelOT/frontend/dist/
+*.tsbuildinfo
+
+# IDE & OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Large datasets, PCAPs & generated lab captures/features
+ml/dataset/
+lab/captures/
+lab/features/
+lab/calibration/
+lab/parity/
+lab/validation/
+lab/logs/
+ml/logs/
+SentinelOT/ai/data/*.csv
+SentinelOT/ai/artifacts/*
+
+# Full backup snapshots & database dumps
+SentinelOT_Backup/
+security_backup_*/
+database_backups/
+
+# Inline backup & pre-migration files
+*.bak
+*.backup
+*_backup.py
+*_before_*
+**/*_before_*
+SentinelOT/frontend/src_before_ml/
+SentinelOT/frontend/src_before_realtime/
+ml/scripts/ml/

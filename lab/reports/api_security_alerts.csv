@@ -1,0 +1,7 @@
+﻿"alert_type","event_id","timestamp","incident_id","severity","device_id","source_type","model_name","predicted_class","score","explanation","source_ip","destination_ip","failed_attempts","threshold","window_seconds","detector","status"
+"bruteforce","synthetic-bf-test-001","2026-11-25T00:00:00+00:00","7be8c3d7","high","","","","","","","192.0.2.10","192.0.2.20","12","5","60","synthetic_integration_test","open"
+"bruteforce","bf-b70885e30f47c10f4c1c34a7b728c96a95edfcfb2770529b48c3a0ff79e3d751","2026-11-24T22:17:56.304993+00:00","a1c1ad10","high","","","","","","","192.168.29.60","192.168.29.134","5","5","60","independent_bruteforce","open"
+"bruteforce","bf-396a0abecb44bb9f6fa28bdfa4ddf1b155adbae02b0e258223ead8a1a18220a2","2026-11-24T22:03:44.651364+00:00","b46b1f63","high","","","","","","","192.168.29.60","192.168.29.134","5","5","60","independent_bruteforce","open"
+"bruteforce","bf-d8998059a49d400e8b055fe7e09736fb71a93da08900749925497869fa957267","2026-11-24T22:01:46.461319+00:00","b46b1f63","high","","","","","","","192.168.29.60","192.168.29.134","5","5","60","independent_bruteforce","open"
+"bruteforce","bf-7a94b9b9162a2a8554bd2df6c9a181fec54dfbcd02be5c28b1647e713abe2793","2026-11-24T21:53:58.576842+00:00","b46b1f63","high","","","","","","","192.168.29.60","192.168.29.134","5","5","60","independent_bruteforce","open"
+"bruteforce","bf-d3de466e6022c9f6e566b9d0900f637ec0325b0cb39ba8a6ff9657bf50846d39","2026-11-24T21:48:34.756000+00:00","b46b1f63","high","","","","","","","192.168.29.60","192.168.29.134","5","5","60","independent_bruteforce","open"

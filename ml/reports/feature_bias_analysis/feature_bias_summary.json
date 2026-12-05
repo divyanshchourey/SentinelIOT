@@ -1,0 +1,25 @@
+{
+    "dataset": "CICIoT2023",
+    "analysis_partition": "validation",
+    "test_set_used_for_feature_selection": false,
+    "features_analysed": 38,
+    "validation_rows_processed": 6152834,
+    "validation_sources_represented": 47,
+    "sampled_rows_per_category": {
+        "Benign": 20000,
+        "DDoS": 20000,
+        "DoS": 20000,
+        "Mirai": 20000,
+        "Reconnaissance": 2262,
+        "Spoofing": 20000,
+        "Web-based": 5409
+    },
+    "constant_features": [
+        "Telnet",
+        "SMTP"
+    ],
+    "high_correlation_pairs": 12,
+    "packet_window_number_available": true,
+    "comparison_pairs_completed": 5,
+    "attack_subtypes_analysed": 21
+}

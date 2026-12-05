@@ -1,0 +1,9 @@
+category,original_samples,corrected_samples,removed_samples,attack_types_before,attack_types_after
+Benign,200000,200000,0,1,1
+BruteForce,13064,13064,0,1,1
+DDoS,200000,200000,0,10,10
+DoS,181173,181173,0,4,4
+Mirai,200001,200000,1,3,3
+Reconnaissance,200001,200000,1,3,3
+Spoofing,200000,200000,0,1,1
+Web-based,16201,16201,0,4,4

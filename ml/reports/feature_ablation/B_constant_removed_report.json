@@ -1,0 +1,150 @@
+{
+    "experiment": "B_constant_removed",
+    "feature_count": 36,
+    "removed_features": [
+        "Telnet",
+        "SMTP"
+    ],
+    "device": "cuda",
+    "training_samples": 1210438,
+    "validation_samples": 77671,
+    "training_seconds": 9.118499600000177,
+    "validation_inference_seconds": 0.06402150000030815,
+    "accuracy": 0.7901147146296559,
+    "macro_f1_supported_classes": 0.6163236157259291,
+    "ddos_to_dos_error_rate": 0.2012,
+    "web_based_recall": 0.21538177112220375,
+    "class_metrics": {
+        "Benign": {
+            "precision": 0.46701191092698086,
+            "recall": 0.9018,
+            "f1": 0.615353121801433,
+            "support": 5000
+        },
+        "DDoS": {
+            "precision": 0.8676133260513381,
+            "recall": 0.7943,
+            "f1": 0.8293395980161837,
+            "support": 20000
+        },
+        "DoS": {
+            "precision": 0.8101894427073754,
+            "recall": 0.881,
+            "f1": 0.8441122928044458,
+            "support": 20000
+        },
+        "Mirai": {
+            "precision": 0.995334370139969,
+            "recall": 0.992,
+            "f1": 0.9936643878496482,
+            "support": 20000
+        },
+        "Reconnaissance": {
+            "precision": 0.28663177925784966,
+            "recall": 0.5327144120247569,
+            "f1": 0.3727188369935045,
+            "support": 2262
+        },
+        "Spoofing": {
+            "precision": 0.6924939467312349,
+            "recall": 0.2288,
+            "f1": 0.343956704750451,
+            "support": 5000
+        },
+        "Web-based": {
+            "precision": 0.5869017632241813,
+            "recall": 0.21538177112220375,
+            "f1": 0.3151203678658372,
+            "support": 5409
+        },
+        "BruteForce": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+        }
+    },
+    "confusion_matrix": [
+        [
+            4509,
+            0,
+            0,
+            0,
+            397,
+            31,
+            33,
+            30
+        ],
+        [
+            0,
+            15886,
+            4024,
+            88,
+            0,
+            1,
+            1,
+            0
+        ],
+        [
+            0,
+            2372,
+            17620,
+            5,
+            1,
+            2,
+            0,
+            0
+        ],
+        [
+            0,
+            52,
+            104,
+            19840,
+            1,
+            3,
+            0,
+            0
+        ],
+        [
+            785,
+            0,
+            0,
+            0,
+            1205,
+            146,
+            24,
+            102
+        ],
+        [
+            2950,
+            0,
+            0,
+            0,
+            139,
+            1144,
+            762,
+            5
+        ],
+        [
+            1411,
+            0,
+            0,
+            0,
+            2461,
+            325,
+            1165,
+            47
+        ],
+        [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ]
+    ],
+    "best_iteration": 47
+}

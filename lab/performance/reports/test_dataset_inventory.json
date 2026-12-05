@@ -1,0 +1,2393 @@
+{
+    "total_files": 159,
+    "total_rows": 6757759,
+    "valid_files": 159,
+    "invalid_files": [],
+    "file_details": [
+        {
+            "file": "Benign_Final_BenignTraffic2.pcap_part_0000.parquet",
+            "rows": 49998,
+            "category": {
+                "Benign": 49998
+            },
+            "attack_type": {
+                "Benign_Final": 49998
+            },
+            "labels": {
+                "0": 49998
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "Benign_Final_BenignTraffic2.pcap_part_0001.parquet",
+            "rows": 49997,
+            "category": {
+                "Benign": 49997
+            },
+            "attack_type": {
+                "Benign_Final": 49997
+            },
+            "labels": {
+                "0": 49997
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "Benign_Final_BenignTraffic2.pcap_part_0002.parquet",
+            "rows": 49997,
+            "category": {
+                "Benign": 49997
+            },
+            "attack_type": {
+                "Benign_Final": 49997
+            },
+            "labels": {
+                "0": 49997
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "Benign_Final_BenignTraffic2.pcap_part_0003.parquet",
+            "rows": 49994,
+            "category": {
+                "Benign": 49994
+            },
+            "attack_type": {
+                "Benign_Final": 49994
+            },
+            "labels": {
+                "0": 49994
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "Benign_Final_BenignTraffic2.pcap_part_0004.parquet",
+            "rows": 49999,
+            "category": {
+                "Benign": 49999
+            },
+            "attack_type": {
+                "Benign_Final": 49999
+            },
+            "labels": {
+                "0": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "Benign_Final_BenignTraffic2.pcap_part_0005.parquet",
+            "rows": 49998,
+            "category": {
+                "Benign": 49998
+            },
+            "attack_type": {
+                "Benign_Final": 49998
+            },
+            "labels": {
+                "0": 49998
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "Benign_Final_BenignTraffic2.pcap_part_0006.parquet",
+            "rows": 10412,
+            "category": {
+                "Benign": 10412
+            },
+            "attack_type": {
+                "Benign_Final": 10412
+            },
+            "labels": {
+                "0": 10412
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ACK_Fragmentation_DDoS-ACK_Fragmentation.pcap_part_0000.parquet",
+            "rows": 25089,
+            "category": {
+                "DDoS": 25089
+            },
+            "attack_type": {
+                "DDoS-ACK_Fragmentation": 25089
+            },
+            "labels": {
+                "1": 25089
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-HTTP_Flood_DDoS-HTTP_Flood-.pcap_part_0000.parquet",
+            "rows": 28790,
+            "category": {
+                "DDoS": 28790
+            },
+            "attack_type": {
+                "DDoS-HTTP_Flood": 28790
+            },
+            "labels": {
+                "1": 28790
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood1.pcap_part_0000.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood1.pcap_part_0001.parquet",
+            "rows": 49999,
+            "category": {
+                "DDoS": 49999
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 49999
+            },
+            "labels": {
+                "1": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood1.pcap_part_0002.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood1.pcap_part_0003.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood1.pcap_part_0004.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood1.pcap_part_0005.parquet",
+            "rows": 18903,
+            "category": {
+                "DDoS": 18903
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 18903
+            },
+            "labels": {
+                "1": 18903
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood16.pcap_part_0000.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood16.pcap_part_0001.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood16.pcap_part_0002.parquet",
+            "rows": 49999,
+            "category": {
+                "DDoS": 49999
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 49999
+            },
+            "labels": {
+                "1": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood16.pcap_part_0003.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood16.pcap_part_0004.parquet",
+            "rows": 49338,
+            "category": {
+                "DDoS": 49338
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 49338
+            },
+            "labels": {
+                "1": 49338
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood21.pcap_part_0000.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood21.pcap_part_0001.parquet",
+            "rows": 49999,
+            "category": {
+                "DDoS": 49999
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 49999
+            },
+            "labels": {
+                "1": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood21.pcap_part_0002.parquet",
+            "rows": 49998,
+            "category": {
+                "DDoS": 49998
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 49998
+            },
+            "labels": {
+                "1": 49998
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood21.pcap_part_0003.parquet",
+            "rows": 49999,
+            "category": {
+                "DDoS": 49999
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 49999
+            },
+            "labels": {
+                "1": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood21.pcap_part_0004.parquet",
+            "rows": 49999,
+            "category": {
+                "DDoS": 49999
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 49999
+            },
+            "labels": {
+                "1": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood21.pcap_part_0005.parquet",
+            "rows": 18530,
+            "category": {
+                "DDoS": 18530
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 18530
+            },
+            "labels": {
+                "1": 18530
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood23.pcap_part_0000.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood23.pcap_part_0001.parquet",
+            "rows": 49999,
+            "category": {
+                "DDoS": 49999
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 49999
+            },
+            "labels": {
+                "1": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood23.pcap_part_0002.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood23.pcap_part_0003.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood23.pcap_part_0004.parquet",
+            "rows": 49999,
+            "category": {
+                "DDoS": 49999
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 49999
+            },
+            "labels": {
+                "1": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood23.pcap_part_0005.parquet",
+            "rows": 18450,
+            "category": {
+                "DDoS": 18450
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 18450
+            },
+            "labels": {
+                "1": 18450
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood26.pcap_part_0000.parquet",
+            "rows": 49999,
+            "category": {
+                "DDoS": 49999
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 49999
+            },
+            "labels": {
+                "1": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood26.pcap_part_0001.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood26.pcap_part_0002.parquet",
+            "rows": 49999,
+            "category": {
+                "DDoS": 49999
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 49999
+            },
+            "labels": {
+                "1": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood26.pcap_part_0003.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood26.pcap_part_0004.parquet",
+            "rows": 49998,
+            "category": {
+                "DDoS": 49998
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 49998
+            },
+            "labels": {
+                "1": 49998
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Flood_DDoS-ICMP_Flood26.pcap_part_0005.parquet",
+            "rows": 18424,
+            "category": {
+                "DDoS": 18424
+            },
+            "attack_type": {
+                "DDoS-ICMP_Flood": 18424
+            },
+            "labels": {
+                "1": 18424
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Fragmentation_DDoS-ICMP_Fragmentation1.pcap_part_0000.parquet",
+            "rows": 22524,
+            "category": {
+                "DDoS": 22524
+            },
+            "attack_type": {
+                "DDoS-ICMP_Fragmentation": 22524
+            },
+            "labels": {
+                "1": 22524
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Fragmentation_DDoS-ICMP_Fragmentation13.pcap_part_0000.parquet",
+            "rows": 22570,
+            "category": {
+                "DDoS": 22570
+            },
+            "attack_type": {
+                "DDoS-ICMP_Fragmentation": 22570
+            },
+            "labels": {
+                "1": 22570
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Fragmentation_DDoS-ICMP_Fragmentation16.pcap_part_0000.parquet",
+            "rows": 23045,
+            "category": {
+                "DDoS": 23045
+            },
+            "attack_type": {
+                "DDoS-ICMP_Fragmentation": 23045
+            },
+            "labels": {
+                "1": 23045
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Fragmentation_DDoS-ICMP_Fragmentation8.pcap_part_0000.parquet",
+            "rows": 22532,
+            "category": {
+                "DDoS": 22532
+            },
+            "attack_type": {
+                "DDoS-ICMP_Fragmentation": 22532
+            },
+            "labels": {
+                "1": 22532
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-ICMP_Fragmentation_DDoS-ICMP_Fragmentation9.pcap_part_0000.parquet",
+            "rows": 23288,
+            "category": {
+                "DDoS": 23288
+            },
+            "attack_type": {
+                "DDoS-ICMP_Fragmentation": 23288
+            },
+            "labels": {
+                "1": 23288
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-PSHACK_FLOOD_DDoS-PSHACK_Flood15.pcap_part_0000.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-PSHACK_FLOOD": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-PSHACK_FLOOD_DDoS-PSHACK_Flood15.pcap_part_0001.parquet",
+            "rows": 28907,
+            "category": {
+                "DDoS": 28907
+            },
+            "attack_type": {
+                "DDoS-PSHACK_FLOOD": 28907
+            },
+            "labels": {
+                "1": 28907
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-PSHACK_FLOOD_DDoS-PSHACK_Flood2.pcap_part_0000.parquet",
+            "rows": 49999,
+            "category": {
+                "DDoS": 49999
+            },
+            "attack_type": {
+                "DDoS-PSHACK_FLOOD": 49999
+            },
+            "labels": {
+                "1": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-PSHACK_FLOOD_DDoS-PSHACK_Flood2.pcap_part_0001.parquet",
+            "rows": 49999,
+            "category": {
+                "DDoS": 49999
+            },
+            "attack_type": {
+                "DDoS-PSHACK_FLOOD": 49999
+            },
+            "labels": {
+                "1": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-PSHACK_FLOOD_DDoS-PSHACK_Flood2.pcap_part_0002.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-PSHACK_FLOOD": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-PSHACK_FLOOD_DDoS-PSHACK_Flood2.pcap_part_0003.parquet",
+            "rows": 49999,
+            "category": {
+                "DDoS": 49999
+            },
+            "attack_type": {
+                "DDoS-PSHACK_FLOOD": 49999
+            },
+            "labels": {
+                "1": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-PSHACK_FLOOD_DDoS-PSHACK_Flood2.pcap_part_0004.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-PSHACK_FLOOD": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-PSHACK_FLOOD_DDoS-PSHACK_Flood2.pcap_part_0005.parquet",
+            "rows": 18128,
+            "category": {
+                "DDoS": 18128
+            },
+            "attack_type": {
+                "DDoS-PSHACK_FLOOD": 18128
+            },
+            "labels": {
+                "1": 18128
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-PSHACK_FLOOD_DDoS-PSHACK_Flood8.pcap_part_0000.parquet",
+            "rows": 49998,
+            "category": {
+                "DDoS": 49998
+            },
+            "attack_type": {
+                "DDoS-PSHACK_FLOOD": 49998
+            },
+            "labels": {
+                "1": 49998
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-PSHACK_FLOOD_DDoS-PSHACK_Flood8.pcap_part_0001.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-PSHACK_FLOOD": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-PSHACK_FLOOD_DDoS-PSHACK_Flood8.pcap_part_0002.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-PSHACK_FLOOD": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-PSHACK_FLOOD_DDoS-PSHACK_Flood8.pcap_part_0003.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-PSHACK_FLOOD": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-PSHACK_FLOOD_DDoS-PSHACK_Flood8.pcap_part_0004.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-PSHACK_FLOOD": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-PSHACK_FLOOD_DDoS-PSHACK_Flood8.pcap_part_0005.parquet",
+            "rows": 18783,
+            "category": {
+                "DDoS": 18783
+            },
+            "attack_type": {
+                "DDoS-PSHACK_FLOOD": 18783
+            },
+            "labels": {
+                "1": 18783
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-RSTFINFLOOD_DDoS-RSTFINFlood10.pcap_part_0000.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-RSTFINFLOOD": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-RSTFINFLOOD_DDoS-RSTFINFlood10.pcap_part_0001.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-RSTFINFLOOD": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-RSTFINFLOOD_DDoS-RSTFINFlood10.pcap_part_0002.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-RSTFINFLOOD": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-RSTFINFLOOD_DDoS-RSTFINFlood10.pcap_part_0003.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-RSTFINFLOOD": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-RSTFINFLOOD_DDoS-RSTFINFlood10.pcap_part_0004.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-RSTFINFLOOD": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-RSTFINFLOOD_DDoS-RSTFINFlood10.pcap_part_0005.parquet",
+            "rows": 18563,
+            "category": {
+                "DDoS": 18563
+            },
+            "attack_type": {
+                "DDoS-RSTFINFLOOD": 18563
+            },
+            "labels": {
+                "1": 18563
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-RSTFINFLOOD_DDoS-RSTFINFlood2.pcap_part_0000.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-RSTFINFLOOD": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-RSTFINFLOOD_DDoS-RSTFINFlood2.pcap_part_0001.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-RSTFINFLOOD": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-RSTFINFLOOD_DDoS-RSTFINFlood2.pcap_part_0002.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-RSTFINFLOOD": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-RSTFINFLOOD_DDoS-RSTFINFlood2.pcap_part_0003.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-RSTFINFLOOD": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-RSTFINFLOOD_DDoS-RSTFINFlood2.pcap_part_0004.parquet",
+            "rows": 49998,
+            "category": {
+                "DDoS": 49998
+            },
+            "attack_type": {
+                "DDoS-RSTFINFLOOD": 49998
+            },
+            "labels": {
+                "1": 49998
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-RSTFINFLOOD_DDoS-RSTFINFlood2.pcap_part_0005.parquet",
+            "rows": 15781,
+            "category": {
+                "DDoS": 15781
+            },
+            "attack_type": {
+                "DDoS-RSTFINFLOOD": 15781
+            },
+            "labels": {
+                "1": 15781
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-RSTFINFLOOD_DDoS-RSTFINFlood8.pcap_part_0000.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-RSTFINFLOOD": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-RSTFINFLOOD_DDoS-RSTFINFlood8.pcap_part_0001.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-RSTFINFLOOD": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-RSTFINFLOOD_DDoS-RSTFINFlood8.pcap_part_0002.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-RSTFINFLOOD": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-RSTFINFLOOD_DDoS-RSTFINFlood8.pcap_part_0003.parquet",
+            "rows": 49999,
+            "category": {
+                "DDoS": 49999
+            },
+            "attack_type": {
+                "DDoS-RSTFINFLOOD": 49999
+            },
+            "labels": {
+                "1": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-RSTFINFLOOD_DDoS-RSTFINFlood8.pcap_part_0004.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-RSTFINFLOOD": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-RSTFINFLOOD_DDoS-RSTFINFlood8.pcap_part_0005.parquet",
+            "rows": 18730,
+            "category": {
+                "DDoS": 18730
+            },
+            "attack_type": {
+                "DDoS-RSTFINFLOOD": 18730
+            },
+            "labels": {
+                "1": 18730
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-SynonymousIP_Flood_DDoS-SynonymousIP_Flood1.pcap_part_0000.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-SynonymousIP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-SynonymousIP_Flood_DDoS-SynonymousIP_Flood1.pcap_part_0001.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-SynonymousIP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-SynonymousIP_Flood_DDoS-SynonymousIP_Flood1.pcap_part_0002.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-SynonymousIP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-SynonymousIP_Flood_DDoS-SynonymousIP_Flood1.pcap_part_0003.parquet",
+            "rows": 49999,
+            "category": {
+                "DDoS": 49999
+            },
+            "attack_type": {
+                "DDoS-SynonymousIP_Flood": 49999
+            },
+            "labels": {
+                "1": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-SynonymousIP_Flood_DDoS-SynonymousIP_Flood1.pcap_part_0004.parquet",
+            "rows": 49999,
+            "category": {
+                "DDoS": 49999
+            },
+            "attack_type": {
+                "DDoS-SynonymousIP_Flood": 49999
+            },
+            "labels": {
+                "1": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-SynonymousIP_Flood_DDoS-SynonymousIP_Flood1.pcap_part_0005.parquet",
+            "rows": 18318,
+            "category": {
+                "DDoS": 18318
+            },
+            "attack_type": {
+                "DDoS-SynonymousIP_Flood": 18318
+            },
+            "labels": {
+                "1": 18318
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-TCP_Flood_DDoS-TCP_Flood17.pcap_part_0000.parquet",
+            "rows": 49998,
+            "category": {
+                "DDoS": 49998
+            },
+            "attack_type": {
+                "DDoS-TCP_Flood": 49998
+            },
+            "labels": {
+                "1": 49998
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-TCP_Flood_DDoS-TCP_Flood17.pcap_part_0001.parquet",
+            "rows": 42792,
+            "category": {
+                "DDoS": 42792
+            },
+            "attack_type": {
+                "DDoS-TCP_Flood": 42792
+            },
+            "labels": {
+                "1": 42792
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood.pcap_part_0000.parquet",
+            "rows": 49999,
+            "category": {
+                "DDoS": 49999
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 49999
+            },
+            "labels": {
+                "1": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood.pcap_part_0001.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood.pcap_part_0002.parquet",
+            "rows": 49998,
+            "category": {
+                "DDoS": 49998
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 49998
+            },
+            "labels": {
+                "1": 49998
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood.pcap_part_0003.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood.pcap_part_0004.parquet",
+            "rows": 49999,
+            "category": {
+                "DDoS": 49999
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 49999
+            },
+            "labels": {
+                "1": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood.pcap_part_0005.parquet",
+            "rows": 16605,
+            "category": {
+                "DDoS": 16605
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 16605
+            },
+            "labels": {
+                "1": 16605
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood13.pcap_part_0000.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood13.pcap_part_0001.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood13.pcap_part_0002.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood13.pcap_part_0003.parquet",
+            "rows": 49999,
+            "category": {
+                "DDoS": 49999
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 49999
+            },
+            "labels": {
+                "1": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood13.pcap_part_0004.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood13.pcap_part_0005.parquet",
+            "rows": 17714,
+            "category": {
+                "DDoS": 17714
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 17714
+            },
+            "labels": {
+                "1": 17714
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood17.pcap_part_0000.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood17.pcap_part_0001.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood17.pcap_part_0002.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood17.pcap_part_0003.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood17.pcap_part_0004.parquet",
+            "rows": 49998,
+            "category": {
+                "DDoS": 49998
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 49998
+            },
+            "labels": {
+                "1": 49998
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood17.pcap_part_0005.parquet",
+            "rows": 16049,
+            "category": {
+                "DDoS": 16049
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 16049
+            },
+            "labels": {
+                "1": 16049
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood18.pcap_part_0000.parquet",
+            "rows": 49997,
+            "category": {
+                "DDoS": 49997
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 49997
+            },
+            "labels": {
+                "1": 49997
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood18.pcap_part_0001.parquet",
+            "rows": 49999,
+            "category": {
+                "DDoS": 49999
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 49999
+            },
+            "labels": {
+                "1": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood18.pcap_part_0002.parquet",
+            "rows": 49998,
+            "category": {
+                "DDoS": 49998
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 49998
+            },
+            "labels": {
+                "1": 49998
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood18.pcap_part_0003.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood18.pcap_part_0004.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood18.pcap_part_0005.parquet",
+            "rows": 16620,
+            "category": {
+                "DDoS": 16620
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 16620
+            },
+            "labels": {
+                "1": 16620
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood19.pcap_part_0000.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood19.pcap_part_0001.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood19.pcap_part_0002.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood19.pcap_part_0003.parquet",
+            "rows": 50000,
+            "category": {
+                "DDoS": 50000
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 50000
+            },
+            "labels": {
+                "1": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood19.pcap_part_0004.parquet",
+            "rows": 49997,
+            "category": {
+                "DDoS": 49997
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 49997
+            },
+            "labels": {
+                "1": 49997
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood19.pcap_part_0005.parquet",
+            "rows": 17985,
+            "category": {
+                "DDoS": 17985
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 17985
+            },
+            "labels": {
+                "1": 17985
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood20.pcap_part_0000.parquet",
+            "rows": 49999,
+            "category": {
+                "DDoS": 49999
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 49999
+            },
+            "labels": {
+                "1": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DDoS-UDP_Flood_DDoS-UDP_Flood20.pcap_part_0001.parquet",
+            "rows": 29331,
+            "category": {
+                "DDoS": 29331
+            },
+            "attack_type": {
+                "DDoS-UDP_Flood": 29331
+            },
+            "labels": {
+                "1": 29331
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DoS-TCP_Flood_DoS-TCP_Flood7.pcap_part_0000.parquet",
+            "rows": 49999,
+            "category": {
+                "DoS": 49999
+            },
+            "attack_type": {
+                "DoS-TCP_Flood": 49999
+            },
+            "labels": {
+                "2": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DoS-TCP_Flood_DoS-TCP_Flood7.pcap_part_0001.parquet",
+            "rows": 49999,
+            "category": {
+                "DoS": 49999
+            },
+            "attack_type": {
+                "DoS-TCP_Flood": 49999
+            },
+            "labels": {
+                "2": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DoS-TCP_Flood_DoS-TCP_Flood7.pcap_part_0002.parquet",
+            "rows": 49999,
+            "category": {
+                "DoS": 49999
+            },
+            "attack_type": {
+                "DoS-TCP_Flood": 49999
+            },
+            "labels": {
+                "2": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DoS-TCP_Flood_DoS-TCP_Flood7.pcap_part_0003.parquet",
+            "rows": 49998,
+            "category": {
+                "DoS": 49998
+            },
+            "attack_type": {
+                "DoS-TCP_Flood": 49998
+            },
+            "labels": {
+                "2": 49998
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DoS-TCP_Flood_DoS-TCP_Flood7.pcap_part_0004.parquet",
+            "rows": 49999,
+            "category": {
+                "DoS": 49999
+            },
+            "attack_type": {
+                "DoS-TCP_Flood": 49999
+            },
+            "labels": {
+                "2": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DoS-TCP_Flood_DoS-TCP_Flood7.pcap_part_0005.parquet",
+            "rows": 15329,
+            "category": {
+                "DoS": 15329
+            },
+            "attack_type": {
+                "DoS-TCP_Flood": 15329
+            },
+            "labels": {
+                "2": 15329
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DoS-UDP_Flood_DoS-UDP_Flood.pcap_part_0000.parquet",
+            "rows": 50000,
+            "category": {
+                "DoS": 50000
+            },
+            "attack_type": {
+                "DoS-UDP_Flood": 50000
+            },
+            "labels": {
+                "2": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DoS-UDP_Flood_DoS-UDP_Flood.pcap_part_0001.parquet",
+            "rows": 49998,
+            "category": {
+                "DoS": 49998
+            },
+            "attack_type": {
+                "DoS-UDP_Flood": 49998
+            },
+            "labels": {
+                "2": 49998
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DoS-UDP_Flood_DoS-UDP_Flood.pcap_part_0002.parquet",
+            "rows": 49997,
+            "category": {
+                "DoS": 49997
+            },
+            "attack_type": {
+                "DoS-UDP_Flood": 49997
+            },
+            "labels": {
+                "2": 49997
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DoS-UDP_Flood_DoS-UDP_Flood.pcap_part_0003.parquet",
+            "rows": 16838,
+            "category": {
+                "DoS": 16838
+            },
+            "attack_type": {
+                "DoS-UDP_Flood": 16838
+            },
+            "labels": {
+                "2": 16838
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DoS-UDP_Flood_DoS-UDP_Flood14.pcap_part_0000.parquet",
+            "rows": 50000,
+            "category": {
+                "DoS": 50000
+            },
+            "attack_type": {
+                "DoS-UDP_Flood": 50000
+            },
+            "labels": {
+                "2": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DoS-UDP_Flood_DoS-UDP_Flood14.pcap_part_0001.parquet",
+            "rows": 49997,
+            "category": {
+                "DoS": 49997
+            },
+            "attack_type": {
+                "DoS-UDP_Flood": 49997
+            },
+            "labels": {
+                "2": 49997
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DoS-UDP_Flood_DoS-UDP_Flood14.pcap_part_0002.parquet",
+            "rows": 49996,
+            "category": {
+                "DoS": 49996
+            },
+            "attack_type": {
+                "DoS-UDP_Flood": 49996
+            },
+            "labels": {
+                "2": 49996
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DoS-UDP_Flood_DoS-UDP_Flood14.pcap_part_0003.parquet",
+            "rows": 49997,
+            "category": {
+                "DoS": 49997
+            },
+            "attack_type": {
+                "DoS-UDP_Flood": 49997
+            },
+            "labels": {
+                "2": 49997
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DoS-UDP_Flood_DoS-UDP_Flood14.pcap_part_0004.parquet",
+            "rows": 50000,
+            "category": {
+                "DoS": 50000
+            },
+            "attack_type": {
+                "DoS-UDP_Flood": 50000
+            },
+            "labels": {
+                "2": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DoS-UDP_Flood_DoS-UDP_Flood14.pcap_part_0005.parquet",
+            "rows": 5526,
+            "category": {
+                "DoS": 5526
+            },
+            "attack_type": {
+                "DoS-UDP_Flood": 5526
+            },
+            "labels": {
+                "2": 5526
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DoS-UDP_Flood_DoS-UDP_Flood4.pcap_part_0000.parquet",
+            "rows": 49999,
+            "category": {
+                "DoS": 49999
+            },
+            "attack_type": {
+                "DoS-UDP_Flood": 49999
+            },
+            "labels": {
+                "2": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DoS-UDP_Flood_DoS-UDP_Flood4.pcap_part_0001.parquet",
+            "rows": 49999,
+            "category": {
+                "DoS": 49999
+            },
+            "attack_type": {
+                "DoS-UDP_Flood": 49999
+            },
+            "labels": {
+                "2": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DoS-UDP_Flood_DoS-UDP_Flood4.pcap_part_0002.parquet",
+            "rows": 31974,
+            "category": {
+                "DoS": 31974
+            },
+            "attack_type": {
+                "DoS-UDP_Flood": 31974
+            },
+            "labels": {
+                "2": 31974
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DoS-UDP_Flood_DoS-UDP_Flood5.pcap_part_0000.parquet",
+            "rows": 49998,
+            "category": {
+                "DoS": 49998
+            },
+            "attack_type": {
+                "DoS-UDP_Flood": 49998
+            },
+            "labels": {
+                "2": 49998
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DoS-UDP_Flood_DoS-UDP_Flood5.pcap_part_0001.parquet",
+            "rows": 49997,
+            "category": {
+                "DoS": 49997
+            },
+            "attack_type": {
+                "DoS-UDP_Flood": 49997
+            },
+            "labels": {
+                "2": 49997
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DoS-UDP_Flood_DoS-UDP_Flood5.pcap_part_0002.parquet",
+            "rows": 14208,
+            "category": {
+                "DoS": 14208
+            },
+            "attack_type": {
+                "DoS-UDP_Flood": 14208
+            },
+            "labels": {
+                "2": 14208
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DoS-UDP_Flood_DoS-UDP_Flood7.pcap_part_0000.parquet",
+            "rows": 49998,
+            "category": {
+                "DoS": 49998
+            },
+            "attack_type": {
+                "DoS-UDP_Flood": 49998
+            },
+            "labels": {
+                "2": 49998
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DoS-UDP_Flood_DoS-UDP_Flood7.pcap_part_0001.parquet",
+            "rows": 49996,
+            "category": {
+                "DoS": 49996
+            },
+            "attack_type": {
+                "DoS-UDP_Flood": 49996
+            },
+            "labels": {
+                "2": 49996
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DoS-UDP_Flood_DoS-UDP_Flood7.pcap_part_0002.parquet",
+            "rows": 49997,
+            "category": {
+                "DoS": 49997
+            },
+            "attack_type": {
+                "DoS-UDP_Flood": 49997
+            },
+            "labels": {
+                "2": 49997
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DoS-UDP_Flood_DoS-UDP_Flood7.pcap_part_0003.parquet",
+            "rows": 25917,
+            "category": {
+                "DoS": 25917
+            },
+            "attack_type": {
+                "DoS-UDP_Flood": 25917
+            },
+            "labels": {
+                "2": 25917
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "Mirai-greeth_flood_Mirai-greeth_flood11.pcap_part_0000.parquet",
+            "rows": 34549,
+            "category": {
+                "Mirai": 34549
+            },
+            "attack_type": {
+                "Mirai-greeth_flood": 34549
+            },
+            "labels": {
+                "3": 34549
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "Mirai-greeth_flood_Mirai-greeth_flood18.pcap_part_0000.parquet",
+            "rows": 34097,
+            "category": {
+                "Mirai": 34097
+            },
+            "attack_type": {
+                "Mirai-greeth_flood": 34097
+            },
+            "labels": {
+                "3": 34097
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "Mirai-greeth_flood_Mirai-greeth_flood25.pcap_part_0000.parquet",
+            "rows": 34079,
+            "category": {
+                "Mirai": 34079
+            },
+            "attack_type": {
+                "Mirai-greeth_flood": 34079
+            },
+            "labels": {
+                "3": 34079
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "Mirai-greeth_flood_Mirai-greeth_flood9.pcap_part_0000.parquet",
+            "rows": 34678,
+            "category": {
+                "Mirai": 34678
+            },
+            "attack_type": {
+                "Mirai-greeth_flood": 34678
+            },
+            "labels": {
+                "3": 34678
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "Mirai-greip_flood_Mirai-greip_flood12.pcap_part_0000.parquet",
+            "rows": 35334,
+            "category": {
+                "Mirai": 35334
+            },
+            "attack_type": {
+                "Mirai-greip_flood": 35334
+            },
+            "labels": {
+                "3": 35334
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "Mirai-greip_flood_Mirai-greip_flood20.pcap_part_0000.parquet",
+            "rows": 35088,
+            "category": {
+                "Mirai": 35088
+            },
+            "attack_type": {
+                "Mirai-greip_flood": 35088
+            },
+            "labels": {
+                "3": 35088
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "Mirai-greip_flood_Mirai-greip_flood5.pcap_part_0000.parquet",
+            "rows": 35449,
+            "category": {
+                "Mirai": 35449
+            },
+            "attack_type": {
+                "Mirai-greip_flood": 35449
+            },
+            "labels": {
+                "3": 35449
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "Mirai-greip_flood_Mirai-greip_flood9.pcap_part_0000.parquet",
+            "rows": 35041,
+            "category": {
+                "Mirai": 35041
+            },
+            "attack_type": {
+                "Mirai-greip_flood": 35041
+            },
+            "labels": {
+                "3": 35041
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "Mirai-udpplain_Mirai-udpplain16.pcap_part_0000.parquet",
+            "rows": 36331,
+            "category": {
+                "Mirai": 36331
+            },
+            "attack_type": {
+                "Mirai-udpplain": 36331
+            },
+            "labels": {
+                "3": 36331
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "Mirai-udpplain_Mirai-udpplain2.pcap_part_0000.parquet",
+            "rows": 36211,
+            "category": {
+                "Mirai": 36211
+            },
+            "attack_type": {
+                "Mirai-udpplain": 36211
+            },
+            "labels": {
+                "3": 36211
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "Mirai-udpplain_Mirai-udpplain22.pcap_part_0000.parquet",
+            "rows": 36611,
+            "category": {
+                "Mirai": 36611
+            },
+            "attack_type": {
+                "Mirai-udpplain": 36611
+            },
+            "labels": {
+                "3": 36611
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "Recon-PortScan_Recon-PortScan.pcap_part_0000.parquet",
+            "rows": 50000,
+            "category": {
+                "Reconnaissance": 50000
+            },
+            "attack_type": {
+                "Recon-PortScan": 50000
+            },
+            "labels": {
+                "4": 50000
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "Recon-PortScan_Recon-PortScan.pcap_part_0001.parquet",
+            "rows": 32283,
+            "category": {
+                "Reconnaissance": 32283
+            },
+            "attack_type": {
+                "Recon-PortScan": 32283
+            },
+            "labels": {
+                "4": 32283
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DNS_Spoofing_DNS_Spoofing.pcap_part_0000.parquet",
+            "rows": 49998,
+            "category": {
+                "Spoofing": 49998
+            },
+            "attack_type": {
+                "DNS_Spoofing": 49998
+            },
+            "labels": {
+                "5": 49998
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DNS_Spoofing_DNS_Spoofing.pcap_part_0001.parquet",
+            "rows": 49998,
+            "category": {
+                "Spoofing": 49998
+            },
+            "attack_type": {
+                "DNS_Spoofing": 49998
+            },
+            "labels": {
+                "5": 49998
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DNS_Spoofing_DNS_Spoofing.pcap_part_0002.parquet",
+            "rows": 49999,
+            "category": {
+                "Spoofing": 49999
+            },
+            "attack_type": {
+                "DNS_Spoofing": 49999
+            },
+            "labels": {
+                "5": 49999
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "DNS_Spoofing_DNS_Spoofing.pcap_part_0003.parquet",
+            "rows": 28898,
+            "category": {
+                "Spoofing": 28898
+            },
+            "attack_type": {
+                "DNS_Spoofing": 28898
+            },
+            "labels": {
+                "5": 28898
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        },
+        {
+            "file": "Backdoor_Malware_Backdoor_Malware.pcap_part_0000.parquet",
+            "rows": 3218,
+            "category": {
+                "Web-based": 3218
+            },
+            "attack_type": {
+                "Backdoor_Malware": 3218
+            },
+            "labels": {
+                "6": 3218
+            },
+            "missing_values": 0,
+            "infinite_values": 0
+        }
+    ]
+}

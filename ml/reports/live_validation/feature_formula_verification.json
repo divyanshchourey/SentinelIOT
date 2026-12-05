@@ -1,0 +1,47 @@
+{
+    "fin_flag_number = fin_count / 10": {
+        "rows": 15253,
+        "match_percentage": 99.99344391267292,
+        "mean_absolute_error": 7.284541474536878e-07
+    },
+    "syn_flag_number = syn_count / 10": {
+        "rows": 18085,
+        "match_percentage": 99.9889411114183,
+        "mean_absolute_error": 2.984144537918379e-06
+    },
+    "rst_flag_number = rst_count / 10": {
+        "rows": 1291,
+        "match_percentage": 100.0,
+        "mean_absolute_error": 0.0
+    },
+    "ack_flag_number = ack_count / 10": {
+        "rows": 99247,
+        "match_percentage": 99.95768134049392,
+        "mean_absolute_error": 0.00017202950918831497
+    },
+    "Tot size = AVG": {
+        "rows": 100000,
+        "match_percentage": 100.0,
+        "mean_absolute_error": 0.0
+    },
+    "Tot sum = AVG * 10": {
+        "rows": 100000,
+        "match_percentage": 99.958,
+        "mean_absolute_error": 2.4446045238095238
+    },
+    "Variance = Std squared": {
+        "rows": 94575,
+        "match_percentage": 100.0,
+        "mean_absolute_error": 9.124652544339486e-11
+    },
+    "Rate = 1 / IAT": {
+        "rows": 100000,
+        "match_percentage": 3.894,
+        "mean_absolute_error": 617.8827394817041
+    },
+    "LLC = IPv": {
+        "rows": 100000,
+        "match_percentage": 100.0,
+        "mean_absolute_error": 0.0
+    }
+}

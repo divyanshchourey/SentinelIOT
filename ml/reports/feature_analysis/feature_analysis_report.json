@@ -1,0 +1,98 @@
+{
+    "sampled_rows": 150870,
+    "raw_features": 39,
+    "constant_features": [],
+    "high_correlation_pairs": 6,
+    "sample_distribution": {
+        "Benign": 20000,
+        "DDoS": 20000,
+        "DoS": 20000,
+        "Mirai": 20000,
+        "Reconnaissance": 20000,
+        "Spoofing": 20000,
+        "Web-based": 17806,
+        "BruteForce": 13064
+    },
+    "duplicate_summary": {
+        "Benign": {
+            "sampled_rows": 20000,
+            "duplicate_rows": 9,
+            "duplicate_percentage": 0.045
+        },
+        "BruteForce": {
+            "sampled_rows": 13064,
+            "duplicate_rows": 2,
+            "duplicate_percentage": 0.015309246785058175
+        },
+        "DDoS": {
+            "sampled_rows": 20000,
+            "duplicate_rows": 619,
+            "duplicate_percentage": 3.0949999999999998
+        },
+        "DoS": {
+            "sampled_rows": 20000,
+            "duplicate_rows": 905,
+            "duplicate_percentage": 4.5249999999999995
+        },
+        "Mirai": {
+            "sampled_rows": 20000,
+            "duplicate_rows": 28,
+            "duplicate_percentage": 0.13999999999999999
+        },
+        "Reconnaissance": {
+            "sampled_rows": 20000,
+            "duplicate_rows": 35,
+            "duplicate_percentage": 0.17500000000000002
+        },
+        "Spoofing": {
+            "sampled_rows": 20000,
+            "duplicate_rows": 859,
+            "duplicate_percentage": 4.295
+        },
+        "Web-based": {
+            "sampled_rows": 17806,
+            "duplicate_rows": 42,
+            "duplicate_percentage": 0.23587554756823542
+        }
+    },
+    "window_correlations": {
+        "ack_flag_number": -0.7390057547490908,
+        "Header_Length": -0.6189695802633042,
+        "HTTPS": -0.573246211576619,
+        "Tot sum": 0.5221068928047872,
+        "Time_To_Live": -0.4415566752465798,
+        "Protocol Type": 0.41327179808606457,
+        "TCP": -0.3695965701652688,
+        "Std": -0.3661888797923311,
+        "psh_flag_number": -0.3641793079046698,
+        "syn_count": 0.3128323720123741,
+        "Max": -0.2960101689150453,
+        "ARP": -0.24966796926313387,
+        "LLC": 0.24966796926312373,
+        "IPv": 0.24966796926312373,
+        "DNS": -0.23914057092727356,
+        "syn_flag_number": 0.20728945809181276,
+        "AVG": -0.18888722707714967,
+        "Tot size": -0.18888722707714967,
+        "ICMP": 0.1790677494833015,
+        "Variance": -0.16603034209377723,
+        "rst_count": 0.16427425024711845,
+        "fin_count": 0.1473033997946968,
+        "SSH": -0.12683887570745409,
+        "HTTP": -0.11558514241900632,
+        "Rate": 0.08940921907774406,
+        "UDP": 0.08717994865607356,
+        "rst_flag_number": 0.08066733199161395,
+        "DHCP": -0.07070014244476691,
+        "fin_flag_number": 0.0693522230826399,
+        "ack_count": -0.05453448008040779,
+        "IGMP": -0.037863085066382446,
+        "ece_flag_number": -0.03314814454558606,
+        "Min": 0.029826929684690803,
+        "cwr_flag_number": -0.0267763856893976,
+        "IRC": -0.023045900982845775,
+        "Telnet": -0.010080915723213948,
+        "SMTP": -0.008244251945627324,
+        "IAT": -0.002294640490046734
+    }
+}

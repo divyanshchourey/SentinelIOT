@@ -1,0 +1,39 @@
+category,feature,mean_abs_shap,mean_shap,rank
+Reconnaissance,Tot sum,0.5342452,-0.1939408,1
+Reconnaissance,ack_flag_number,0.42003202,-0.32798782,2
+Reconnaissance,syn_flag_number,0.14314127,-0.10108004,3
+Reconnaissance,IAT,0.12347486,-0.028245062,4
+Reconnaissance,HTTPS,0.08743959,0.0011509687,5
+Reconnaissance,Header_Length,0.08368144,-0.0018828579,6
+Reconnaissance,Std,0.08141115,0.0060554557,7
+Reconnaissance,Max,0.051563576,0.008295058,8
+Reconnaissance,HTTP,0.048307277,-0.01019578,9
+Reconnaissance,fin_flag_number,0.048294507,-0.02256077,10
+Reconnaissance,rst_flag_number,0.045414463,-0.0403435,11
+Reconnaissance,Min,0.04224911,0.020752475,12
+Reconnaissance,ack_count,0.032091565,0.0042188466,13
+Reconnaissance,syn_count,0.031930298,-0.027518224,14
+Reconnaissance,AVG,0.028613128,0.010654292,15
+Reconnaissance,Rate,0.027601298,-0.0013249529,16
+Reconnaissance,TCP,0.026467469,-0.02523985,17
+Reconnaissance,Time_To_Live,0.021366045,-0.0014522574,18
+Reconnaissance,Variance,0.019042684,0.0010174356,19
+Reconnaissance,psh_flag_number,0.015272203,-0.005886911,20
+Reconnaissance,UDP,0.014703609,-0.0076253694,21
+Reconnaissance,ICMP,0.012890046,-0.0012463003,22
+Reconnaissance,fin_count,0.011284507,-0.0042504356,23
+Reconnaissance,SSH,0.008092738,0.006950254,24
+Reconnaissance,Tot size,0.007089888,0.0013556703,25
+Reconnaissance,ARP,0.0057689445,0.0030800828,26
+Reconnaissance,rst_count,0.0041468157,-0.0029234744,27
+Reconnaissance,DNS,0.0038988534,0.0022909595,28
+Reconnaissance,ece_flag_number,0.0012338532,-0.00010253632,29
+Reconnaissance,IPv,0.0002566002,0.00016642698,30
+Reconnaissance,Protocol Type,0.00016127825,3.5694182e-05,31
+Reconnaissance,cwr_flag_number,8.941423e-05,-3.7730006e-05,32
+Reconnaissance,DHCP,4.0280236e-05,3.233592e-05,33
+Reconnaissance,Telnet,0.0,0.0,34
+Reconnaissance,IRC,0.0,0.0,35
+Reconnaissance,SMTP,0.0,0.0,36
+Reconnaissance,LLC,0.0,0.0,37
+Reconnaissance,IGMP,0.0,0.0,38

@@ -1,0 +1,82 @@
+{
+    "dataset": "CICIoT2023",
+    "feature_count": 38,
+    "excluded_features": [
+        "Number"
+    ],
+    "category_cap": 200000,
+    "source_files_in_manifest": 309,
+    "source_files_processed": 215,
+    "missing_source_representations": 0,
+    "source_overlap": false,
+    "training_distribution": [
+        {
+            "category": "Benign",
+            "original_samples": 200000,
+            "corrected_samples": 200000,
+            "removed_samples": 0,
+            "attack_types_before": 1,
+            "attack_types_after": 1
+        },
+        {
+            "category": "BruteForce",
+            "original_samples": 13064,
+            "corrected_samples": 13064,
+            "removed_samples": 0,
+            "attack_types_before": 1,
+            "attack_types_after": 1
+        },
+        {
+            "category": "DDoS",
+            "original_samples": 200000,
+            "corrected_samples": 200000,
+            "removed_samples": 0,
+            "attack_types_before": 10,
+            "attack_types_after": 10
+        },
+        {
+            "category": "DoS",
+            "original_samples": 181173,
+            "corrected_samples": 181173,
+            "removed_samples": 0,
+            "attack_types_before": 4,
+            "attack_types_after": 4
+        },
+        {
+            "category": "Mirai",
+            "original_samples": 200001,
+            "corrected_samples": 200000,
+            "removed_samples": 1,
+            "attack_types_before": 3,
+            "attack_types_after": 3
+        },
+        {
+            "category": "Reconnaissance",
+            "original_samples": 200001,
+            "corrected_samples": 200000,
+            "removed_samples": 1,
+            "attack_types_before": 3,
+            "attack_types_after": 3
+        },
+        {
+            "category": "Spoofing",
+            "original_samples": 200000,
+            "corrected_samples": 200000,
+            "removed_samples": 0,
+            "attack_types_before": 1,
+            "attack_types_after": 1
+        },
+        {
+            "category": "Web-based",
+            "original_samples": 16201,
+            "corrected_samples": 16201,
+            "removed_samples": 0,
+            "attack_types_before": 4,
+            "attack_types_after": 4
+        }
+    ],
+    "isolation_forest_samples": 200000,
+    "isolation_forest_only_benign": true,
+    "validation_and_test_modified": false,
+    "attack_type_coverage_file": "attack_type_coverage.csv"
+}

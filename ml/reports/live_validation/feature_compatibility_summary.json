@@ -1,0 +1,28 @@
+{
+    "training_file": "C:\\Users\\chanc\\Desktop\\SentinelOT_Full_Stack_Starter\\ml\\dataset\\processed\\model_ready\\isolation_forest\\benign_train.parquet",
+    "live_file": "C:\\Users\\chanc\\Desktop\\SentinelOT_Full_Stack_Starter\\lab\\features\\experimental_features_raw_packets_20261125_033329.csv",
+    "training_sample_rows": 100000,
+    "live_rows": 8,
+    "feature_count": 38,
+    "structural_validation": "PASS",
+    "no_large_shift": 27,
+    "review": 7,
+    "high_shift": 4,
+    "semantic_compatibility_verified": false,
+    "automatic_ml_alerts_allowed": false,
+    "high_shift_features": [
+        "Rate",
+        "fin_flag_number",
+        "syn_flag_number",
+        "Min"
+    ],
+    "review_features": [
+        "psh_flag_number",
+        "syn_count",
+        "fin_count",
+        "HTTP",
+        "HTTPS",
+        "UDP",
+        "LLC"
+    ]
+}

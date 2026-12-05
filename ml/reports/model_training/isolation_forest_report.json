@@ -1,0 +1,39 @@
+{
+    "model": "Isolation Forest",
+    "objective": "benign-versus-attack anomaly detection",
+    "features": 38,
+    "training_samples": 200000,
+    "training_data_category": "Benign only",
+    "training_seconds": 0.6143257000003359,
+    "anomaly_threshold": -0.5417501330375671,
+    "threshold_calibration": {
+        "method": "benign validation score percentile",
+        "target_benign_false_positive_rate": 0.01,
+        "benign_validation_samples": 25000
+    },
+    "test_samples": 6757759,
+    "accuracy": 0.4593718124603141,
+    "precision": 0.9991007383806074,
+    "recall": 0.4337347790507873,
+    "f1_score": 0.6048771582488917,
+    "roc_auc": 0.9705020505621219,
+    "average_precision": 0.9981410016769728,
+    "false_positive_rate": 0.008109022374716087,
+    "confusion_matrix": [
+        [
+            307878,
+            2517
+        ],
+        [
+            3650918,
+            2796446
+        ]
+    ],
+    "inference_latency": {
+        "batch_count": 159,
+        "mean_batch_seconds": 0.1974284440251745,
+        "median_batch_seconds": 0.20292689999951108,
+        "p95_batch_seconds": 0.3332153100002869,
+        "total_measured_seconds": 31.391122600002745
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "selected_experiment": "D_aggregate_reduced",
+    "selection_partition": "validation",
+    "selection_metric": "supported_class_macro_f1",
+    "selected_macro_f1": 0.649425897314651,
+    "ddos_to_dos_error": 0.19105,
+    "web_based_recall": 0.1926418931410612,
+    "warning": "Validation winner only. Final independent test evaluation is still required."
+}

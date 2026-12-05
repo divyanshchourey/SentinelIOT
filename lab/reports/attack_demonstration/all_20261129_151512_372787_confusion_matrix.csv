@@ -1,0 +1,9 @@
+,Benign,DDoS,DoS,Mirai,Reconnaissance,Spoofing,Web-based,BruteForce
+Benign,94,0,0,0,6,0,0,0
+DDoS,0,66,34,0,0,0,0,0
+DoS,0,2,98,0,0,0,0,0
+Mirai,0,0,1,99,0,0,0,0
+Reconnaissance,26,0,0,0,69,5,0,0
+Spoofing,16,0,0,0,6,76,2,0
+Web-based,22,0,0,0,48,10,20,0
+BruteForce,0,0,0,0,0,0,0,0

@@ -1,0 +1,13 @@
+feature_a,feature_b,correlation
+Rate,IAT,-0.9908251244269258
+fin_flag_number,fin_count,0.9995517919803106
+syn_flag_number,syn_count,0.9975583582283223
+rst_flag_number,rst_count,0.9999522768250877
+ack_flag_number,ack_count,0.9852449469753144
+ack_flag_number,TCP,0.9911473427234734
+ack_count,TCP,0.9763992443231057
+ARP,IPv,-1.0
+ARP,LLC,-1.0
+IPv,LLC,1.0
+AVG,Tot size,1.0
+Std,Variance,0.9999997203115052

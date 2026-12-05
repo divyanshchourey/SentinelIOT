@@ -1,0 +1,7 @@
+feature_1,feature_2,correlation
+fin_count,rst_count,0.9581708040948675
+ARP,IPv,-0.9999999999999996
+ARP,LLC,-0.9999999999999996
+IPv,LLC,1.0
+Max,Std,0.9531637389927011
+AVG,Tot size,1.0

@@ -1,0 +1,37 @@
+{
+    "timestamp": "2026-11-26T13:06:19.992705",
+    "database": "sentinelot",
+    "queries_per_test": 50,
+    "results": {
+        "connection": {
+            "average_ms": 0.072,
+            "median_ms": 0.057,
+            "minimum_ms": 0.052,
+            "maximum_ms": 0.688
+        },
+        "current_user": {
+            "average_ms": 0.074,
+            "median_ms": 0.058,
+            "minimum_ms": 0.056,
+            "maximum_ms": 0.273
+        },
+        "prediction_count": {
+            "average_ms": 0.125,
+            "median_ms": 0.093,
+            "minimum_ms": 0.086,
+            "maximum_ms": 0.524
+        },
+        "incident_count": {
+            "average_ms": 0.065,
+            "median_ms": 0.062,
+            "minimum_ms": 0.06,
+            "maximum_ms": 0.157
+        },
+        "alert_count": {
+            "average_ms": 0.072,
+            "median_ms": 0.061,
+            "minimum_ms": 0.059,
+            "maximum_ms": 0.238
+        }
+    }
+}

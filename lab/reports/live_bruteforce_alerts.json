@@ -1,0 +1,67 @@
+{
+    "project": "SentinelOT",
+    "module": "Live Independent BruteForce Detector",
+    "method": "TShark + Sliding Window",
+    "configuration": {
+        "threshold": 5,
+        "window_seconds": 60,
+        "server_port": "8080"
+    },
+    "statistics": {
+        "observed_401_responses": 5,
+        "total_alerts": 1
+    },
+    "events": [
+        {
+            "source_ip": "192.168.29.60",
+            "server_ip": "192.168.29.134",
+            "response_code": 401,
+            "attempts_in_window": 1,
+            "timestamp": "2026-11-29T14:53:01.243598+00:00"
+        },
+        {
+            "source_ip": "192.168.29.60",
+            "server_ip": "192.168.29.134",
+            "response_code": 401,
+            "attempts_in_window": 2,
+            "timestamp": "2026-11-29T14:53:02.297072+00:00"
+        },
+        {
+            "source_ip": "192.168.29.60",
+            "server_ip": "192.168.29.134",
+            "response_code": 401,
+            "attempts_in_window": 3,
+            "timestamp": "2026-11-29T14:53:03.377462+00:00"
+        },
+        {
+            "source_ip": "192.168.29.60",
+            "server_ip": "192.168.29.134",
+            "response_code": 401,
+            "attempts_in_window": 4,
+            "timestamp": "2026-11-29T14:53:04.476043+00:00"
+        },
+        {
+            "source_ip": "192.168.29.60",
+            "server_ip": "192.168.29.134",
+            "response_code": 401,
+            "attempts_in_window": 5,
+            "timestamp": "2026-11-29T14:53:05.521478+00:00"
+        }
+    ],
+    "alerts": [
+        {
+            "alert_type": "BRUTEFORCE",
+            "severity": "HIGH",
+            "source_ip": "192.168.29.60",
+            "server_ip": "192.168.29.134",
+            "failed_attempts": 5,
+            "threshold": 5,
+            "window_seconds": 60,
+            "timestamp": "2026-11-29T14:53:05.521478+00:00",
+            "status": "DETECTED",
+            "delivery_status": "stored",
+            "event_id": "bf-b79a5ef119da0bfec50135be6cbb61209afc5eb7f29a014940042bb2fdb70e22"
+        }
+    ],
+    "generated_at": "2026-11-29T15:30:43.294931+00:00"
+}

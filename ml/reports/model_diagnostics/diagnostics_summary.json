@@ -1,0 +1,289 @@
+{
+    "dataset": "CICIoT2023",
+    "test_samples": 6757759,
+    "feature_count": 38,
+    "xgboost": {
+        "supported_class_macro_f1": 0.7250277738123836,
+        "class_metrics": [
+            {
+                "category": "Benign",
+                "precision": 0.8669453434296555,
+                "recall": 0.8966800367273957,
+                "f1_score": 0.8815620268720821,
+                "support": 310395
+            },
+            {
+                "category": "DDoS",
+                "precision": 0.9895297504825346,
+                "recall": 0.7539523580765244,
+                "f1_score": 0.8558255746940573,
+                "support": 4685747
+            },
+            {
+                "category": "DoS",
+                "precision": 0.48200752082886494,
+                "recall": 0.965946537749323,
+                "f1_score": 0.6431053432330087,
+                "support": 1109755
+            },
+            {
+                "category": "Mirai",
+                "precision": 0.9966543641360198,
+                "recall": 0.9987095708548835,
+                "f1_score": 0.9976809090733304,
+                "support": 387468
+            },
+            {
+                "category": "Reconnaissance",
+                "precision": 0.6129342854850357,
+                "recall": 0.7427050545070063,
+                "f1_score": 0.6716084115898389,
+                "support": 82283
+            },
+            {
+                "category": "Spoofing",
+                "precision": 0.960322270879162,
+                "recall": 0.7882197738312846,
+                "f1_score": 0.8658013176719083,
+                "support": 178893
+            },
+            {
+                "category": "Web-based",
+                "precision": 0.13833181403828623,
+                "recall": 0.18862647607209446,
+                "f1_score": 0.1596108335524586,
+                "support": 3218
+            },
+            {
+                "category": "BruteForce",
+                "precision": 0.0,
+                "recall": 0,
+                "f1_score": 0,
+                "support": 0
+            }
+        ],
+        "top_20_features": [
+            {
+                "feature": "Tot sum",
+                "importance": 0.13452310860157013
+            },
+            {
+                "feature": "Protocol Type",
+                "importance": 0.11904310435056686
+            },
+            {
+                "feature": "Tot size",
+                "importance": 0.06602839380502701
+            },
+            {
+                "feature": "AVG",
+                "importance": 0.06364873051643372
+            },
+            {
+                "feature": "Min",
+                "importance": 0.05940069258213043
+            },
+            {
+                "feature": "HTTPS",
+                "importance": 0.04910537227988243
+            },
+            {
+                "feature": "syn_count",
+                "importance": 0.048340026289224625
+            },
+            {
+                "feature": "TCP",
+                "importance": 0.045446041971445084
+            },
+            {
+                "feature": "ack_flag_number",
+                "importance": 0.04422452300786972
+            },
+            {
+                "feature": "SSH",
+                "importance": 0.041739728301763535
+            },
+            {
+                "feature": "ack_count",
+                "importance": 0.025845209136605263
+            },
+            {
+                "feature": "Max",
+                "importance": 0.025487737730145454
+            },
+            {
+                "feature": "Std",
+                "importance": 0.02368307113647461
+            },
+            {
+                "feature": "IAT",
+                "importance": 0.021338870748877525
+            },
+            {
+                "feature": "syn_flag_number",
+                "importance": 0.021253786981105804
+            },
+            {
+                "feature": "rst_count",
+                "importance": 0.020257338881492615
+            },
+            {
+                "feature": "fin_count",
+                "importance": 0.019892694428563118
+            },
+            {
+                "feature": "rst_flag_number",
+                "importance": 0.019794508814811707
+            },
+            {
+                "feature": "UDP",
+                "importance": 0.018478285521268845
+            },
+            {
+                "feature": "Header_Length",
+                "importance": 0.01785269007086754
+            }
+        ],
+        "confusion_matrix": [
+            [
+                278325,
+                0,
+                0,
+                0,
+                25539,
+                3062,
+                1258,
+                2211
+            ],
+            [
+                14,
+                3532830,
+                1151814,
+                838,
+                236,
+                11,
+                2,
+                2
+            ],
+            [
+                4,
+                37064,
+                1071964,
+                461,
+                46,
+                216,
+                0,
+                0
+            ],
+            [
+                1,
+                308,
+                179,
+                386968,
+                1,
+                10,
+                0,
+                1
+            ],
+            [
+                17342,
+                0,
+                0,
+                0,
+                61112,
+                2151,
+                652,
+                1026
+            ],
+            [
+                24606,
+                9,
+                0,
+                0,
+                11301,
+                141007,
+                1869,
+                101
+            ],
+            [
+                749,
+                0,
+                0,
+                0,
+                1469,
+                376,
+                607,
+                17
+            ],
+            [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        ],
+        "inference": {
+            "batch_count": 292,
+            "mean_batch_seconds": 0.014087632191803257,
+            "p95_batch_seconds": 0.01787853499972698
+        }
+    },
+    "isolation_forest": {
+        "roc_auc": 0.9705020505621219,
+        "average_precision": 0.9981410016769728,
+        "validation_benign_samples": 295565,
+        "threshold_analysis": [
+            {
+                "target_validation_fpr": 0.01,
+                "threshold": -0.5376877877885128,
+                "test_precision": 0.9990691410840193,
+                "test_recall": 0.5012336824786068,
+                "test_f1": 0.6675547053189673,
+                "test_fpr": 0.009700542856682613,
+                "true_positive": 3231636,
+                "false_positive": 3011,
+                "true_negative": 307384,
+                "false_negative": 3215728
+            },
+            {
+                "target_validation_fpr": 0.02,
+                "threshold": -0.5173661141593181,
+                "test_precision": 0.9988288305017253,
+                "test_recall": 0.8259466969756942,
+                "test_f1": 0.9041981996957751,
+                "test_fpr": 0.020116303419836015,
+                "true_positive": 5325179,
+                "false_positive": 6244,
+                "true_negative": 304151,
+                "false_negative": 1122185
+            },
+            {
+                "target_validation_fpr": 0.05,
+                "threshold": -0.4849857940674121,
+                "test_precision": 0.9970200158567963,
+                "test_recall": 0.8427921860779072,
+                "test_f1": 0.9134417935088806,
+                "test_fpr": 0.05232365212068493,
+                "true_positive": 5433788,
+                "false_positive": 16241,
+                "true_negative": 294154,
+                "false_negative": 1013576
+            }
+        ],
+        "inference": {
+            "batch_count": 292,
+            "mean_batch_seconds": 0.09563301027395164,
+            "p95_batch_seconds": 0.15903572999973214
+        }
+    },
+    "evaluation_notes": [
+        "Thresholds calibrated using benign validation data.",
+        "Test data was not used for threshold selection.",
+        "BruteForce test support may be zero.",
+        "Results are dataset-based, not live-network performance."
+    ]
+}

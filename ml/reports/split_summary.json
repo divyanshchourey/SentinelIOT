@@ -1,0 +1,108 @@
+{
+    "total_source_files": 309,
+    "total_rows": 46775660,
+    "random_seed": 42,
+    "source_overlap": false,
+    "feature_count": 38,
+    "excluded_features": [
+        "Number"
+    ],
+    "source_coverage": [
+        {
+            "category": "Benign",
+            "source_files": 4,
+            "train_files": 2,
+            "validation_files": 1,
+            "test_files": 1,
+            "evaluation_limitation": "All three partitions represented"
+        },
+        {
+            "category": "BruteForce",
+            "source_files": 1,
+            "train_files": 1,
+            "validation_files": 0,
+            "test_files": 0,
+            "evaluation_limitation": "Training only; no independent test source"
+        },
+        {
+            "category": "DDoS",
+            "source_files": 176,
+            "train_files": 124,
+            "validation_files": 26,
+            "test_files": 26,
+            "evaluation_limitation": "All three partitions represented"
+        },
+        {
+            "category": "DoS",
+            "source_files": 38,
+            "train_files": 26,
+            "validation_files": 6,
+            "test_files": 6,
+            "evaluation_limitation": "All three partitions represented"
+        },
+        {
+            "category": "Mirai",
+            "source_files": 76,
+            "train_files": 54,
+            "validation_files": 11,
+            "test_files": 11,
+            "evaluation_limitation": "All three partitions represented"
+        },
+        {
+            "category": "Reconnaissance",
+            "source_files": 5,
+            "train_files": 3,
+            "validation_files": 1,
+            "test_files": 1,
+            "evaluation_limitation": "All three partitions represented"
+        },
+        {
+            "category": "Spoofing",
+            "source_files": 3,
+            "train_files": 1,
+            "validation_files": 1,
+            "test_files": 1,
+            "evaluation_limitation": "All three partitions represented"
+        },
+        {
+            "category": "Web-based",
+            "source_files": 6,
+            "train_files": 4,
+            "validation_files": 1,
+            "test_files": 1,
+            "evaluation_limitation": "All three partitions represented"
+        }
+    ],
+    "row_distribution": {
+        "test": {
+            "Benign": 310395,
+            "BruteForce": 0,
+            "DDoS": 4685747,
+            "DoS": 1109755,
+            "Mirai": 387468,
+            "Reconnaissance": 82283,
+            "Spoofing": 178893,
+            "Web-based": 3218
+        },
+        "train": {
+            "Benign": 492166,
+            "BruteForce": 13064,
+            "DDoS": 24921249,
+            "DoS": 5690286,
+            "Mirai": 1878432,
+            "Reconnaissance": 605976,
+            "Spoofing": 247693,
+            "Web-based": 16201
+        },
+        "validation": {
+            "Benign": 295565,
+            "BruteForce": 0,
+            "DDoS": 4376926,
+            "DoS": 1044853,
+            "Mirai": 367970,
+            "Reconnaissance": 2262,
+            "Spoofing": 59849,
+            "Web-based": 5409
+        }
+    }
+}

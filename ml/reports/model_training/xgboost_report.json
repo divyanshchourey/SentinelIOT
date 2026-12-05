@@ -1,0 +1,218 @@
+{
+    "model": "XGBoost",
+    "objective": "eight-category multiclass classification",
+    "classes_in_label_order": [
+        "Benign",
+        "DDoS",
+        "DoS",
+        "Mirai",
+        "Reconnaissance",
+        "Spoofing",
+        "Web-based",
+        "BruteForce"
+    ],
+    "label_mapping": {
+        "Benign": 0,
+        "BruteForce": 7,
+        "DDoS": 1,
+        "DoS": 2,
+        "Mirai": 3,
+        "Reconnaissance": 4,
+        "Spoofing": 5,
+        "Web-based": 6
+    },
+    "features": 38,
+    "training_samples": 1210438,
+    "validation_samples": 127523,
+    "test_samples": 6757759,
+    "training_class_distribution": {
+        "Benign": 200000,
+        "DDoS": 200000,
+        "Mirai": 200000,
+        "Reconnaissance": 200000,
+        "Spoofing": 200000,
+        "DoS": 181173,
+        "Web-based": 16201,
+        "BruteForce": 13064
+    },
+    "validation_class_distribution": {
+        "Benign": 25000,
+        "DDoS": 25000,
+        "DoS": 25000,
+        "Mirai": 25000,
+        "Reconnaissance": 2262,
+        "Spoofing": 19852,
+        "Web-based": 5409
+    },
+    "test_class_distribution": {
+        "Benign": 310395,
+        "DDoS": 4685747,
+        "DoS": 1109755,
+        "Mirai": 387468,
+        "Reconnaissance": 82283,
+        "Spoofing": 178893,
+        "Web-based": 3218,
+        "BruteForce": 0
+    },
+    "categories_without_validation_samples": [
+        "BruteForce"
+    ],
+    "categories_without_test_samples": [
+        "BruteForce"
+    ],
+    "device": "cuda",
+    "training_seconds": 9.613521399999627,
+    "best_iteration": 41,
+    "accuracy": 0.809856196410674,
+    "macro_f1_all_eight_classes": 0.6343993020858356,
+    "macro_f1_classes_with_test_support": 0.7250277738123836,
+    "weighted_f1": 0.8278979375927414,
+    "class_metrics": {
+        "Benign": {
+            "precision": 0.8669453434296555,
+            "recall": 0.8966800367273957,
+            "f1_score": 0.8815620268720821,
+            "support": 310395,
+            "evaluated": true
+        },
+        "DDoS": {
+            "precision": 0.9895297504825346,
+            "recall": 0.7539523580765244,
+            "f1_score": 0.8558255746940573,
+            "support": 4685747,
+            "evaluated": true
+        },
+        "DoS": {
+            "precision": 0.48200752082886494,
+            "recall": 0.965946537749323,
+            "f1_score": 0.6431053432330087,
+            "support": 1109755,
+            "evaluated": true
+        },
+        "Mirai": {
+            "precision": 0.9966543641360198,
+            "recall": 0.9987095708548835,
+            "f1_score": 0.9976809090733304,
+            "support": 387468,
+            "evaluated": true
+        },
+        "Reconnaissance": {
+            "precision": 0.6129342854850357,
+            "recall": 0.7427050545070063,
+            "f1_score": 0.6716084115898389,
+            "support": 82283,
+            "evaluated": true
+        },
+        "Spoofing": {
+            "precision": 0.960322270879162,
+            "recall": 0.7882197738312846,
+            "f1_score": 0.8658013176719083,
+            "support": 178893,
+            "evaluated": true
+        },
+        "Web-based": {
+            "precision": 0.13833181403828623,
+            "recall": 0.18862647607209446,
+            "f1_score": 0.1596108335524586,
+            "support": 3218,
+            "evaluated": true
+        },
+        "BruteForce": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0.0,
+            "support": 0,
+            "evaluated": false
+        }
+    },
+    "confusion_matrix": [
+        [
+            278325,
+            0,
+            0,
+            0,
+            25539,
+            3062,
+            1258,
+            2211
+        ],
+        [
+            14,
+            3532830,
+            1151814,
+            838,
+            236,
+            11,
+            2,
+            2
+        ],
+        [
+            4,
+            37064,
+            1071964,
+            461,
+            46,
+            216,
+            0,
+            0
+        ],
+        [
+            1,
+            308,
+            179,
+            386968,
+            1,
+            10,
+            0,
+            1
+        ],
+        [
+            17342,
+            0,
+            0,
+            0,
+            61112,
+            2151,
+            652,
+            1026
+        ],
+        [
+            24606,
+            9,
+            0,
+            0,
+            11301,
+            141007,
+            1869,
+            101
+        ],
+        [
+            749,
+            0,
+            0,
+            0,
+            1469,
+            376,
+            607,
+            17
+        ],
+        [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ]
+    ],
+    "inference_latency": {
+        "batch_count": 159,
+        "mean_batch_seconds": 0.02280809308178859,
+        "median_batch_seconds": 0.023988200000530924,
+        "p95_batch_seconds": 0.03090201000022716,
+        "total_measured_seconds": 3.626486800004386
+    },
+    "evaluation_note": "A class with zero test support cannot be evaluated on this test split. Its per-class metrics are marked evaluated=false and must not be interpreted as measured performance."
+}

@@ -1,0 +1,39 @@
+category,feature,mean_abs_shap,mean_shap,rank
+BruteForce,IAT,0.6929414,-0.36230612,1
+BruteForce,Tot sum,0.2118303,-0.1609724,2
+BruteForce,Rate,0.20030537,-0.10332843,3
+BruteForce,SSH,0.18761607,-0.16920896,4
+BruteForce,ack_flag_number,0.15689577,-0.01884536,5
+BruteForce,DNS,0.13750206,-0.0048438576,6
+BruteForce,HTTP,0.10403602,-0.011746769,7
+BruteForce,Max,0.094725505,-0.028971104,8
+BruteForce,Min,0.086306006,0.012434111,9
+BruteForce,HTTPS,0.04374244,0.018381394,10
+BruteForce,Time_To_Live,0.04139138,0.0041961586,11
+BruteForce,psh_flag_number,0.033782065,0.017778037,12
+BruteForce,Std,0.033628527,-0.00675198,13
+BruteForce,ack_count,0.031852357,0.0033817699,14
+BruteForce,syn_flag_number,0.030981502,-0.01265946,15
+BruteForce,Header_Length,0.02440887,0.00338507,16
+BruteForce,AVG,0.015802592,-0.0054511465,17
+BruteForce,TCP,0.011302432,-0.008862855,18
+BruteForce,Variance,0.010143619,-0.0002468459,19
+BruteForce,ICMP,0.00940646,6.1143845e-05,20
+BruteForce,fin_flag_number,0.009381776,0.0001215577,21
+BruteForce,rst_count,0.009358611,0.0048404443,22
+BruteForce,UDP,0.008476943,-0.00084253476,23
+BruteForce,rst_flag_number,0.0072863926,-0.0026663532,24
+BruteForce,Tot size,0.005780788,-0.0006929561,25
+BruteForce,syn_count,0.0043457774,0.0025359597,26
+BruteForce,fin_count,0.0017292137,-0.00047895304,27
+BruteForce,ARP,0.0012892252,0.00071852823,28
+BruteForce,DHCP,0.00047155618,-0.00015122142,29
+BruteForce,IPv,0.0003309293,5.4775024e-05,30
+BruteForce,Protocol Type,0.000106315616,2.0650354e-05,31
+BruteForce,cwr_flag_number,8.9904715e-05,2.6772132e-05,32
+BruteForce,ece_flag_number,7.713225e-05,-1.4381008e-05,33
+BruteForce,Telnet,0.0,0.0,34
+BruteForce,IRC,0.0,0.0,35
+BruteForce,SMTP,0.0,0.0,36
+BruteForce,LLC,0.0,0.0,37
+BruteForce,IGMP,0.0,0.0,38

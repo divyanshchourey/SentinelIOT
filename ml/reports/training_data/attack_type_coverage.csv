@@ -1,0 +1,35 @@
+attack_type,category,train_source_files,validation_source_files,test_source_files,corrected_train_samples,coverage_status
+Backdoor_Malware,Web-based,0,0,1,0,Partial coverage
+Benign_Final,Benign,2,1,1,200000,All three partitions
+BrowserHijacking,Web-based,1,0,0,5859,Training only
+CommandInjection,Web-based,0,1,0,0,Partial coverage
+DDoS-ACK_Fragmentation,DDoS,7,5,1,20000,All three partitions
+DDoS-HTTP_Flood,DDoS,0,0,1,0,Partial coverage
+DDoS-ICMP_Flood,DDoS,18,4,5,20000,All three partitions
+DDoS-ICMP_Fragmentation,DDoS,13,2,5,20000,All three partitions
+DDoS-PSHACK_FLOOD,DDoS,12,1,3,20000,All three partitions
+DDoS-RSTFINFLOOD,DDoS,13,0,3,20000,Partial coverage
+DDoS-SYN_Flood,DDoS,15,1,0,20000,Partial coverage
+DDoS-SlowLoris,DDoS,0,1,0,0,Partial coverage
+DDoS-SynonymousIP_Flood,DDoS,10,3,1,20000,All three partitions
+DDoS-TCP_Flood,DDoS,12,5,1,20000,All three partitions
+DDoS-UDP_Flood,DDoS,13,2,6,20000,All three partitions
+DDoS-UDP_Fragmentation,DDoS,11,2,0,20000,Partial coverage
+DNS_Spoofing,Spoofing,0,0,1,0,Partial coverage
+DictionaryBruteForce,BruteForce,1,0,0,13064,Training only
+DoS-HTTP_Flood,DoS,1,1,0,31173,Partial coverage
+DoS-SYN_Flood,DoS,7,1,0,50000,Partial coverage
+DoS-TCP_Flood,DoS,8,2,1,50000,All three partitions
+DoS-UDP_Flood,DoS,10,2,5,50000,All three partitions
+MITM-ArpSpoofing,Spoofing,1,1,0,200000,Partial coverage
+Mirai-greeth_flood,Mirai,21,4,4,66666,All three partitions
+Mirai-greip_flood,Mirai,16,2,4,66667,All three partitions
+Mirai-udpplain,Mirai,17,5,3,66667,All three partitions
+Recon-HostDiscovery,Reconnaissance,1,0,0,66666,Training only
+Recon-OSScan,Reconnaissance,1,0,0,66667,Training only
+Recon-PingSweep,Reconnaissance,0,1,0,0,Partial coverage
+Recon-PortScan,Reconnaissance,0,0,1,0,Partial coverage
+SqlInjection,Web-based,1,0,0,5244,Training only
+Uploading_Attack,Web-based,1,0,0,1252,Training only
+VulnerabilityScan,Reconnaissance,1,0,0,66667,Training only
+XSS,Web-based,1,0,0,3846,Training only

@@ -1,0 +1,150 @@
+{
+    "project": "SentinelOT",
+    "model": "A_baseline",
+    "model_type": "XGBoost",
+    "feature_count": 38,
+    "analysis_partition": "validation",
+    "test_partition_used": false,
+    "validation_rows_processed": 6152834,
+    "validation_sources_represented": 47,
+    "shap_sample_count": 2979,
+    "sample_count_per_class": {
+        "Benign": 428,
+        "DDoS": 428,
+        "DoS": 430,
+        "Mirai": 428,
+        "Reconnaissance": 428,
+        "Spoofing": 409,
+        "Web-based": 428,
+        "BruteForce": 0
+    },
+    "shap_output_shape": [
+        2979,
+        38,
+        8
+    ],
+    "shap_calculation_seconds": 0.6626501000000644,
+    "global_importance_method": "mean absolute SHAP over samples and all class outputs",
+    "beeswarm_method": "separate signed SHAP values for each class; no averaging of signed values across classes",
+    "beeswarm_files": {
+        "Benign": "shap_benign_beeswarm.png",
+        "DDoS": "shap_ddos_beeswarm.png",
+        "DoS": "shap_dos_beeswarm.png",
+        "Mirai": "shap_mirai_beeswarm.png",
+        "Reconnaissance": "shap_reconnaissance_beeswarm.png",
+        "Spoofing": "shap_spoofing_beeswarm.png",
+        "Web-based": "shap_web_based_beeswarm.png",
+        "BruteForce": "shap_bruteforce_beeswarm.png"
+    },
+    "top_20_global_features": [
+        {
+            "feature": "Tot sum",
+            "mean_abs_shap": 0.49570974707603455,
+            "rank": 1
+        },
+        {
+            "feature": "AVG",
+            "mean_abs_shap": 0.24722982943058014,
+            "rank": 2
+        },
+        {
+            "feature": "IAT",
+            "mean_abs_shap": 0.22525066137313843,
+            "rank": 3
+        },
+        {
+            "feature": "ack_flag_number",
+            "mean_abs_shap": 0.21332663297653198,
+            "rank": 4
+        },
+        {
+            "feature": "HTTPS",
+            "mean_abs_shap": 0.1500522643327713,
+            "rank": 5
+        },
+        {
+            "feature": "Max",
+            "mean_abs_shap": 0.1389104723930359,
+            "rank": 6
+        },
+        {
+            "feature": "Header_Length",
+            "mean_abs_shap": 0.11094525456428528,
+            "rank": 7
+        },
+        {
+            "feature": "Min",
+            "mean_abs_shap": 0.10524661093950272,
+            "rank": 8
+        },
+        {
+            "feature": "Std",
+            "mean_abs_shap": 0.0957617461681366,
+            "rank": 9
+        },
+        {
+            "feature": "Rate",
+            "mean_abs_shap": 0.059911563992500305,
+            "rank": 10
+        },
+        {
+            "feature": "Tot size",
+            "mean_abs_shap": 0.05891939997673035,
+            "rank": 11
+        },
+        {
+            "feature": "TCP",
+            "mean_abs_shap": 0.05772913247346878,
+            "rank": 12
+        },
+        {
+            "feature": "psh_flag_number",
+            "mean_abs_shap": 0.048296473920345306,
+            "rank": 13
+        },
+        {
+            "feature": "ack_count",
+            "mean_abs_shap": 0.041687194257974625,
+            "rank": 14
+        },
+        {
+            "feature": "HTTP",
+            "mean_abs_shap": 0.04059406742453575,
+            "rank": 15
+        },
+        {
+            "feature": "Time_To_Live",
+            "mean_abs_shap": 0.04031097888946533,
+            "rank": 16
+        },
+        {
+            "feature": "UDP",
+            "mean_abs_shap": 0.0383630134165287,
+            "rank": 17
+        },
+        {
+            "feature": "DNS",
+            "mean_abs_shap": 0.029671315103769302,
+            "rank": 18
+        },
+        {
+            "feature": "syn_flag_number",
+            "mean_abs_shap": 0.02957281656563282,
+            "rank": 19
+        },
+        {
+            "feature": "SSH",
+            "mean_abs_shap": 0.027874985709786415,
+            "rank": 20
+        }
+    ],
+    "explained_target_classes": [
+        "DDoS",
+        "DoS",
+        "Web-based"
+    ],
+    "local_explanations_generated": 6,
+    "output_directory": "C:\\Users\\chanc\\Desktop\\SentinelOT_Full_Stack_Starter\\ml\\reports\\shap_explainability",
+    "test_data_used": false,
+    "model_modified": false
+}

@@ -1,0 +1,430 @@
+{
+    "timestamp": "2026-11-26T13:02:34.194610",
+    "duration_seconds": 60,
+    "cpu_average": 6.69,
+    "cpu_peak": 22.8,
+    "ram_average": 60.7,
+    "ram_peak": 62.0,
+    "samples": [
+        {
+            "second": 1,
+            "cpu_percent": 7.5,
+            "ram_percent": 60.1,
+            "ram_used_mb": 9675.74,
+            "ram_available_mb": 6411.17
+        },
+        {
+            "second": 2,
+            "cpu_percent": 6.6,
+            "ram_percent": 60.6,
+            "ram_used_mb": 9755.72,
+            "ram_available_mb": 6331.19
+        },
+        {
+            "second": 3,
+            "cpu_percent": 3.5,
+            "ram_percent": 60.6,
+            "ram_used_mb": 9748.43,
+            "ram_available_mb": 6338.48
+        },
+        {
+            "second": 4,
+            "cpu_percent": 0.9,
+            "ram_percent": 60.7,
+            "ram_used_mb": 9757.0,
+            "ram_available_mb": 6329.91
+        },
+        {
+            "second": 5,
+            "cpu_percent": 4.4,
+            "ram_percent": 60.6,
+            "ram_used_mb": 9754.79,
+            "ram_available_mb": 6332.12
+        },
+        {
+            "second": 6,
+            "cpu_percent": 1.1,
+            "ram_percent": 60.6,
+            "ram_used_mb": 9754.28,
+            "ram_available_mb": 6332.63
+        },
+        {
+            "second": 7,
+            "cpu_percent": 1.1,
+            "ram_percent": 60.6,
+            "ram_used_mb": 9755.58,
+            "ram_available_mb": 6331.34
+        },
+        {
+            "second": 8,
+            "cpu_percent": 0.6,
+            "ram_percent": 60.6,
+            "ram_used_mb": 9753.53,
+            "ram_available_mb": 6333.38
+        },
+        {
+            "second": 9,
+            "cpu_percent": 5.1,
+            "ram_percent": 60.6,
+            "ram_used_mb": 9753.48,
+            "ram_available_mb": 6333.43
+        },
+        {
+            "second": 10,
+            "cpu_percent": 3.1,
+            "ram_percent": 60.3,
+            "ram_used_mb": 9692.87,
+            "ram_available_mb": 6394.04
+        },
+        {
+            "second": 11,
+            "cpu_percent": 2.4,
+            "ram_percent": 60.2,
+            "ram_used_mb": 9690.03,
+            "ram_available_mb": 6396.89
+        },
+        {
+            "second": 12,
+            "cpu_percent": 1.6,
+            "ram_percent": 60.2,
+            "ram_used_mb": 9686.61,
+            "ram_available_mb": 6400.31
+        },
+        {
+            "second": 13,
+            "cpu_percent": 0.7,
+            "ram_percent": 60.2,
+            "ram_used_mb": 9686.49,
+            "ram_available_mb": 6400.43
+        },
+        {
+            "second": 14,
+            "cpu_percent": 0.5,
+            "ram_percent": 60.2,
+            "ram_used_mb": 9685.98,
+            "ram_available_mb": 6400.93
+        },
+        {
+            "second": 15,
+            "cpu_percent": 0.5,
+            "ram_percent": 60.2,
+            "ram_used_mb": 9686.27,
+            "ram_available_mb": 6400.64
+        },
+        {
+            "second": 16,
+            "cpu_percent": 1.9,
+            "ram_percent": 60.2,
+            "ram_used_mb": 9687.44,
+            "ram_available_mb": 6399.48
+        },
+        {
+            "second": 17,
+            "cpu_percent": 0.3,
+            "ram_percent": 60.2,
+            "ram_used_mb": 9686.15,
+            "ram_available_mb": 6400.76
+        },
+        {
+            "second": 18,
+            "cpu_percent": 1.1,
+            "ram_percent": 60.2,
+            "ram_used_mb": 9685.16,
+            "ram_available_mb": 6401.76
+        },
+        {
+            "second": 19,
+            "cpu_percent": 0.8,
+            "ram_percent": 60.2,
+            "ram_used_mb": 9685.68,
+            "ram_available_mb": 6401.24
+        },
+        {
+            "second": 20,
+            "cpu_percent": 0.7,
+            "ram_percent": 60.2,
+            "ram_used_mb": 9687.23,
+            "ram_available_mb": 6399.68
+        },
+        {
+            "second": 21,
+            "cpu_percent": 1.1,
+            "ram_percent": 60.2,
+            "ram_used_mb": 9687.79,
+            "ram_available_mb": 6399.12
+        },
+        {
+            "second": 22,
+            "cpu_percent": 0.8,
+            "ram_percent": 60.2,
+            "ram_used_mb": 9686.73,
+            "ram_available_mb": 6400.19
+        },
+        {
+            "second": 23,
+            "cpu_percent": 3.4,
+            "ram_percent": 60.2,
+            "ram_used_mb": 9687.86,
+            "ram_available_mb": 6399.05
+        },
+        {
+            "second": 24,
+            "cpu_percent": 1.6,
+            "ram_percent": 60.2,
+            "ram_used_mb": 9687.54,
+            "ram_available_mb": 6399.38
+        },
+        {
+            "second": 25,
+            "cpu_percent": 0.6,
+            "ram_percent": 60.2,
+            "ram_used_mb": 9686.76,
+            "ram_available_mb": 6400.16
+        },
+        {
+            "second": 26,
+            "cpu_percent": 0.9,
+            "ram_percent": 60.2,
+            "ram_used_mb": 9687.32,
+            "ram_available_mb": 6399.59
+        },
+        {
+            "second": 27,
+            "cpu_percent": 0.5,
+            "ram_percent": 60.2,
+            "ram_used_mb": 9686.69,
+            "ram_available_mb": 6400.22
+        },
+        {
+            "second": 28,
+            "cpu_percent": 1.2,
+            "ram_percent": 60.2,
+            "ram_used_mb": 9689.49,
+            "ram_available_mb": 6397.43
+        },
+        {
+            "second": 29,
+            "cpu_percent": 1.5,
+            "ram_percent": 60.2,
+            "ram_used_mb": 9690.11,
+            "ram_available_mb": 6396.8
+        },
+        {
+            "second": 30,
+            "cpu_percent": 0.4,
+            "ram_percent": 60.2,
+            "ram_used_mb": 9688.09,
+            "ram_available_mb": 6398.83
+        },
+        {
+            "second": 31,
+            "cpu_percent": 1.3,
+            "ram_percent": 60.1,
+            "ram_used_mb": 9665.78,
+            "ram_available_mb": 6421.13
+        },
+        {
+            "second": 32,
+            "cpu_percent": 2.1,
+            "ram_percent": 60.1,
+            "ram_used_mb": 9665.87,
+            "ram_available_mb": 6421.05
+        },
+        {
+            "second": 33,
+            "cpu_percent": 0.7,
+            "ram_percent": 60.1,
+            "ram_used_mb": 9667.82,
+            "ram_available_mb": 6419.09
+        },
+        {
+            "second": 34,
+            "cpu_percent": 0.5,
+            "ram_percent": 60.1,
+            "ram_used_mb": 9668.92,
+            "ram_available_mb": 6418.0
+        },
+        {
+            "second": 35,
+            "cpu_percent": 1.8,
+            "ram_percent": 60.1,
+            "ram_used_mb": 9670.0,
+            "ram_available_mb": 6416.91
+        },
+        {
+            "second": 36,
+            "cpu_percent": 1.7,
+            "ram_percent": 60.1,
+            "ram_used_mb": 9675.65,
+            "ram_available_mb": 6411.27
+        },
+        {
+            "second": 37,
+            "cpu_percent": 6.7,
+            "ram_percent": 60.2,
+            "ram_used_mb": 9686.37,
+            "ram_available_mb": 6400.54
+        },
+        {
+            "second": 38,
+            "cpu_percent": 5.0,
+            "ram_percent": 60.3,
+            "ram_used_mb": 9694.68,
+            "ram_available_mb": 6392.23
+        },
+        {
+            "second": 39,
+            "cpu_percent": 22.5,
+            "ram_percent": 60.7,
+            "ram_used_mb": 9772.35,
+            "ram_available_mb": 6314.57
+        },
+        {
+            "second": 40,
+            "cpu_percent": 20.6,
+            "ram_percent": 60.9,
+            "ram_used_mb": 9794.34,
+            "ram_available_mb": 6292.58
+        },
+        {
+            "second": 41,
+            "cpu_percent": 19.6,
+            "ram_percent": 61.0,
+            "ram_used_mb": 9806.59,
+            "ram_available_mb": 6280.32
+        },
+        {
+            "second": 42,
+            "cpu_percent": 22.8,
+            "ram_percent": 61.1,
+            "ram_used_mb": 9824.04,
+            "ram_available_mb": 6262.87
+        },
+        {
+            "second": 43,
+            "cpu_percent": 22.6,
+            "ram_percent": 61.4,
+            "ram_used_mb": 9875.33,
+            "ram_available_mb": 6211.58
+        },
+        {
+            "second": 44,
+            "cpu_percent": 16.4,
+            "ram_percent": 61.5,
+            "ram_used_mb": 9887.49,
+            "ram_available_mb": 6199.43
+        },
+        {
+            "second": 45,
+            "cpu_percent": 14.3,
+            "ram_percent": 61.4,
+            "ram_used_mb": 9871.68,
+            "ram_available_mb": 6215.23
+        },
+        {
+            "second": 46,
+            "cpu_percent": 13.3,
+            "ram_percent": 61.5,
+            "ram_used_mb": 9896.54,
+            "ram_available_mb": 6190.38
+        },
+        {
+            "second": 47,
+            "cpu_percent": 8.9,
+            "ram_percent": 61.8,
+            "ram_used_mb": 9943.42,
+            "ram_available_mb": 6143.49
+        },
+        {
+            "second": 48,
+            "cpu_percent": 9.2,
+            "ram_percent": 61.5,
+            "ram_used_mb": 9895.41,
+            "ram_available_mb": 6191.5
+        },
+        {
+            "second": 49,
+            "cpu_percent": 12.8,
+            "ram_percent": 61.8,
+            "ram_used_mb": 9943.97,
+            "ram_available_mb": 6142.94
+        },
+        {
+            "second": 50,
+            "cpu_percent": 14.4,
+            "ram_percent": 61.3,
+            "ram_used_mb": 9863.09,
+            "ram_available_mb": 6223.83
+        },
+        {
+            "second": 51,
+            "cpu_percent": 14.5,
+            "ram_percent": 61.3,
+            "ram_used_mb": 9865.71,
+            "ram_available_mb": 6221.2
+        },
+        {
+            "second": 52,
+            "cpu_percent": 14.0,
+            "ram_percent": 61.4,
+            "ram_used_mb": 9874.01,
+            "ram_available_mb": 6212.9
+        },
+        {
+            "second": 53,
+            "cpu_percent": 19.8,
+            "ram_percent": 61.5,
+            "ram_used_mb": 9892.49,
+            "ram_available_mb": 6194.42
+        },
+        {
+            "second": 54,
+            "cpu_percent": 21.5,
+            "ram_percent": 61.6,
+            "ram_used_mb": 9905.21,
+            "ram_available_mb": 6181.7
+        },
+        {
+            "second": 55,
+            "cpu_percent": 14.8,
+            "ram_percent": 61.8,
+            "ram_used_mb": 9934.35,
+            "ram_available_mb": 6152.56
+        },
+        {
+            "second": 56,
+            "cpu_percent": 13.0,
+            "ram_percent": 62.0,
+            "ram_used_mb": 9976.79,
+            "ram_available_mb": 6110.13
+        },
+        {
+            "second": 57,
+            "cpu_percent": 8.2,
+            "ram_percent": 61.4,
+            "ram_used_mb": 9875.05,
+            "ram_available_mb": 6211.86
+        },
+        {
+            "second": 58,
+            "cpu_percent": 8.6,
+            "ram_percent": 61.6,
+            "ram_used_mb": 9912.52,
+            "ram_available_mb": 6174.4
+        },
+        {
+            "second": 59,
+            "cpu_percent": 5.7,
+            "ram_percent": 61.9,
+            "ram_used_mb": 9960.49,
+            "ram_available_mb": 6126.43
+        },
+        {
+            "second": 60,
+            "cpu_percent": 8.0,
+            "ram_percent": 61.3,
+            "ram_used_mb": 9859.12,
+            "ram_available_mb": 6227.79
+        }
+    ]
+}

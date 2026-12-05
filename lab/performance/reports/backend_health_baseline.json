@@ -1,0 +1,12 @@
+{
+    "timestamp": "2026-11-26T13:05:29.590459",
+    "endpoint": "/health",
+    "requests": 100,
+    "success_rate": 100,
+    "average_ms": 14.062,
+    "median_ms": 15.443,
+    "minimum_ms": 1.363,
+    "maximum_ms": 17.75,
+    "p95_ms": 16.313,
+    "p99_ms": 16.752
+}

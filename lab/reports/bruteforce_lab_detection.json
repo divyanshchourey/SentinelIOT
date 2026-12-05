@@ -1,0 +1,37 @@
+{
+    "project": "SentinelOT",
+    "module": "Independent BruteForce Detection",
+    "detection_method": "Sliding Window Rule-Based",
+    "input_file": "C:\\Users\\chanc\\Desktop\\SentinelOT_Full_Stack_Starter\\lab\\captures\\live\\bruteforce_packet_features.csv",
+    "configuration": {
+        "threshold": 5,
+        "window_seconds": 60,
+        "authentication_server_port": "8080"
+    },
+    "statistics": {
+        "total_csv_rows": 88,
+        "total_post_requests": 8,
+        "total_http_401_responses": 8,
+        "total_alerts": 1,
+        "unique_clients": 1
+    },
+    "clients": {
+        "192.168.29.60": {
+            "authentication_requests": 8,
+            "failed_responses_401": 8,
+            "detection_status": "BRUTEFORCE_DETECTED"
+        }
+    },
+    "alerts": [
+        {
+            "alert_type": "BRUTEFORCE",
+            "severity": "HIGH",
+            "source_ip": "192.168.29.60",
+            "failed_attempts": 5,
+            "threshold": 5,
+            "window_seconds": 60,
+            "timestamp": "2026-11-24T19:50:07.136262+00:00",
+            "status": "DETECTED"
+        }
+    ]
+}

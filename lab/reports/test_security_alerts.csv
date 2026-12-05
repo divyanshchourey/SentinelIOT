@@ -1,0 +1,3 @@
+﻿"alert_type","event_id","timestamp","incident_id","severity","device_id","source_type","model_name","predicted_class","score","explanation","source_ip","destination_ip","failed_attempts","threshold","window_seconds","detector","status"
+"bruteforce","TEST-BF-001","2026-11-25T10:30:00+00:00","TEST-INCIDENT-002","high","","","","","","","192.0.2.10","192.0.2.20","8","5","60","bruteforce","open"
+"general","TEST-GENERAL-001","2026-11-25T10:00:00+00:00","TEST-INCIDENT-001","high","TEST-DEVICE-001","network","test_detector","DoS","0.95","{""feature"":""Rate"",""value"":125.5}","","","","","","",""

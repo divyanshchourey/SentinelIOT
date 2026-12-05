@@ -1,0 +1,10 @@
+{
+    "Benign": 0,
+    "DDoS": 1,
+    "DoS": 2,
+    "Mirai": 3,
+    "Reconnaissance": 4,
+    "Spoofing": 5,
+    "Web-based": 6,
+    "BruteForce": 7
+}
